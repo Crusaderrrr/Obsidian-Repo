@@ -22,7 +22,16 @@
   "showShortcuts": true,
   "markdownOnly": false,
   "unresolvedLinks": false,
-  "recentFilesStore": [],
+  "recentFilesStore": [
+    {
+      "filepath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
+      "timestamp": 1796079697342
+    },
+    {
+      "filepath": "01 - Areas/00 - Personal/Main.md",
+      "timestamp": 1796079492028
+    }
+  ],
   "bookmarkedFileStore": [],
   "searchDelay": 0,
   "replaceNewTabs": true,
