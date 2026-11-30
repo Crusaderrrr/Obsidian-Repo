@@ -1,3 +1,1 @@
-https://vm.tiktok.com/ZN8uqbHop
-
-Дата: 25-11-2026 | Время: 29:24
+https://youtu.be/4RgthPDSXKs?is=gRNnHrxsoV_2NRFi - freelance guide 
