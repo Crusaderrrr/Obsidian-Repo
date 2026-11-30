@@ -106,7 +106,7 @@
         }
       },
       {
-        "id": "b3bb96595fb68b2d",
+        "id": "09129280c38820ab",
         "type": "leaf",
         "state": {
           "type": "file-explorer",
@@ -121,7 +121,7 @@
         }
       },
       {
-        "id": "09129280c38820ab",
+        "id": "91f3778f632d75ab",
         "type": "leaf",
         "state": {
           "type": "mk-path-view",
@@ -210,13 +210,14 @@
       "obsidian-kanban:Create new board": false,
       "omnisearch:Omnisearch": false,
       "templater-obsidian:Templater": false,
-      "periodic-notes:Open today": false,
-      "cmdr:Create or edit task": false
+      "cmdr:Create or edit task": false,
+      "periodic-notes:Open today": false
     }
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
     "01 - Areas/00 - Personal/Main.md",
+    "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
     "01 - Areas/00 - Personal/01 - Weekly Notes/W48-2026.md",
     "01 - Areas/00 - Personal/Content/Hollow Knight Platinum plan.md",
     "03 - Telegram/Telegram BOT.md",
@@ -245,7 +246,6 @@
     "01 - Areas/01 - Programming/Programming Content/Docker Compose.md",
     "01 - Areas/01 - Programming/Programming Content/How to properly upgrade versions.md",
     "01 - Areas/00 - Personal/00 - Daily Notes/2026-10-27.md",
-    "01 - Areas/01 - Programming/Programming Content/Spring Filters & Interceptors.md",
     "04 - Attachments/Pasted image 20261028143333.png",
     "04 - Attachments/Pasted image 20261028143214.png",
     "01 - Areas/02 - Projects/GH Archive parser",
