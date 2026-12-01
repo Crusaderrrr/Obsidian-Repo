@@ -1,0 +1,62 @@
+# Task Board Logs
+
+## System Information
+
+- **Obsidian version**: 1.15.1 (404)
+- **API version**: 1.15.1
+- **Operating system**: ios 27.3 (Apple iPhone16,2)
+- **WebView version**: 27.3
+- **Use [[Wikilinks]]**: true
+- **Base color scheme**: dark
+- **Community theme**: AnuPpuccin v1.5.0
+- **Snippets enabled**: 2
+- **Plugins installed**: 29
+- **Plugins enabled**: 
+  - Advanced Canvas v5.2.0
+  - Calendar v1.5.10
+  - Callout Manager v1.1.0
+  - Code Styler v1.1.7
+  - Dataview v0.5.68
+  - Highlightr v1.2.2
+  - Home tab v1.2.2
+  - Homepage v4.2.2
+  - Iconize v2.14.7
+  - Kanban v2.0.51
+  - make.md v1.3.5
+  - Omnisearch v1.28.2
+  - Outliner v4.9.0
+  - Supercharged Links v0.14.0
+  - Templater v2.12.1
+  - Style Settings v1.0.9
+  - Periodic Notes v0.0.17
+  - Tasks v8.7.0
+  - Commander v0.7.1
+  - Task Board v1.10.13
+
+## Recent Bug Reports
+
+Timestamp : 2026-12-01T23:41:09
+ID : 145
+Message : 
+Context : RealTimeScanner.ts/initializeTasksCache
+Version : 1.10.13
+
+#### Bug Content
+```log
+No need to worry if this is appearing on the fresh install.
+Error: The file “tasks.json” couldn’t be opened because there is no such file.
+```
+
+-------------
+
+Timestamp : 2026-12-01T23:41:14
+ID : 131
+Message : 
+Context : TaskBoardViewContent.tsx/loading boards and tasks useEffect
+Version : 1.10.13
+
+#### Bug Content
+```log
+No need to worry about this bug, if its appearing on the fresh install.
+Error: The file “tasks.json” couldn’t be opened because there is no such file.
+```

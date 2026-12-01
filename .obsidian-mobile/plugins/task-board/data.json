@@ -1,11 +1,11 @@
 {
-  "version": "1.6.0",
+  "version": "1.10.13",
   "data": {
     "boardConfigs": [
       {
         "columns": [
           {
-            "id": 1,
+            "id": 2978988443,
             "colType": "undated",
             "active": true,
             "collapsed": false,
@@ -18,7 +18,7 @@
             }
           },
           {
-            "id": 2,
+            "id": 4241545019,
             "colType": "dated",
             "active": true,
             "collapsed": false,
@@ -31,7 +31,7 @@
             }
           },
           {
-            "id": 3,
+            "id": 3816205135,
             "colType": "dated",
             "active": true,
             "collapsed": false,
@@ -44,7 +44,7 @@
             }
           },
           {
-            "id": 4,
+            "id": 3536736836,
             "colType": "dated",
             "active": true,
             "collapsed": false,
@@ -57,7 +57,7 @@
             }
           },
           {
-            "id": 5,
+            "id": 286802791,
             "colType": "dated",
             "active": true,
             "collapsed": false,
@@ -70,7 +70,7 @@
             }
           },
           {
-            "id": 6,
+            "id": 3020271642,
             "colType": "completed",
             "active": true,
             "collapsed": false,
@@ -83,7 +83,7 @@
         "filterPolarity": "0",
         "filterScope": "Both",
         "name": "Time Based Workflow",
-        "index": 1,
+        "index": 0,
         "showColumnTags": false,
         "showFilteredTags": true,
         "hideEmptyColumns": false
@@ -91,7 +91,7 @@
       {
         "columns": [
           {
-            "id": 7,
+            "id": 337823548,
             "colType": "untagged",
             "active": true,
             "collapsed": false,
@@ -99,7 +99,7 @@
             "index": 1
           },
           {
-            "id": 8,
+            "id": 1413030695,
             "colType": "namedTag",
             "active": true,
             "collapsed": false,
@@ -108,7 +108,7 @@
             "coltag": "pending"
           },
           {
-            "id": 9,
+            "id": 1860515456,
             "colType": "namedTag",
             "active": true,
             "collapsed": false,
@@ -117,7 +117,7 @@
             "coltag": "working"
           },
           {
-            "id": 10,
+            "id": 3035320374,
             "colType": "namedTag",
             "active": true,
             "collapsed": false,
@@ -126,7 +126,7 @@
             "coltag": "done"
           },
           {
-            "id": 11,
+            "id": 675913918,
             "colType": "namedTag",
             "active": true,
             "collapsed": false,
@@ -135,7 +135,7 @@
             "coltag": "Test"
           },
           {
-            "id": 12,
+            "id": 3337541588,
             "colType": "Completed",
             "active": true,
             "collapsed": false,
@@ -148,7 +148,7 @@
         "filterPolarity": "0",
         "filterScope": "Both",
         "name": "Static Kanban",
-        "index": 2,
+        "index": 1,
         "showColumnTags": false,
         "showFilteredTags": true,
         "hideEmptyColumns": false
@@ -167,6 +167,10 @@
           "values": []
         },
         "tags": {
+          "polarity": 3,
+          "values": []
+        },
+        "frontmatter": {
           "polarity": 3,
           "values": []
         }
@@ -212,7 +216,21 @@
       "customStatuses": [
         {
           "symbol": " ",
-          "name": "Unchecked",
+          "name": "Todo",
+          "nextStatusSymbol": "x",
+          "availableAsCommand": false,
+          "type": "TODO"
+        },
+        {
+          "symbol": "<",
+          "name": "Ready to start",
+          "nextStatusSymbol": "x",
+          "availableAsCommand": false,
+          "type": "TODO"
+        },
+        {
+          "symbol": "?",
+          "name": "In Review",
           "nextStatusSymbol": "x",
           "availableAsCommand": false,
           "type": "TODO"
@@ -225,18 +243,25 @@
           "type": "IN_PROGRESS"
         },
         {
-          "symbol": "-",
-          "name": "Cancelled",
-          "nextStatusSymbol": "x",
-          "availableAsCommand": true,
-          "type": "CANCELLED"
-        },
-        {
           "symbol": "x",
           "name": "Done",
           "nextStatusSymbol": " ",
           "availableAsCommand": true,
           "type": "DONE"
+        },
+        {
+          "symbol": "X",
+          "name": "Completed",
+          "nextStatusSymbol": " ",
+          "availableAsCommand": true,
+          "type": "DONE"
+        },
+        {
+          "symbol": "-",
+          "name": "Cancelled",
+          "nextStatusSymbol": "x",
+          "availableAsCommand": true,
+          "type": "CANCELLED"
         }
       ],
       "compatiblePlugins": {
@@ -262,7 +287,149 @@
           "targetColumn": "Completed"
         }
       ],
-      "cardSectionsVisibility": "showSubTasksOnly"
+      "cardSectionsVisibility": "showSubTasksOnly",
+      "taskPropertyFormat": "2",
+      "dateFormat": "yyyy-MM-dd",
+      "dateTimeFormat": "yyyy-MM-dd'T'HH:mm:ss",
+      "defaultStartTime": "",
+      "autoAddCompletedDate": false,
+      "autoAddCancelledDate": false,
+      "showModifiedFilesNotice": false,
+      "scanMode": "automatic",
+      "visiblePropertiesList": [
+        "checkbox",
+        "id",
+        "title",
+        "subTasksMinimized",
+        "descriptionMinimized",
+        "status",
+        "tags",
+        "time",
+        "reminder",
+        "priority",
+        "createdDate",
+        "startDate",
+        "scheduledDate",
+        "dueDate",
+        "completionDate",
+        "cancelledDate",
+        "dependsOn",
+        "filePath"
+      ],
+      "taskCardStyle": "emoji",
+      "dragAutoScrollEdgePercent": 20,
+      "doubleClickCardToEdit": "none",
+      "taskNoteIdentifierTag": "taskNote",
+      "taskNoteDefaultLocation": "Meta/Task_Board/Task_Notes",
+      "archivedTBNotesFolderPath": "Meta/Task_Board/Archived_Task_Notes",
+      "frontmatterFormatting": [
+        {
+          "index": 0,
+          "property": "ID",
+          "key": "id",
+          "taskItemKey": "id"
+        },
+        {
+          "index": 1,
+          "property": "Title",
+          "key": "title",
+          "taskItemKey": "title"
+        },
+        {
+          "index": 2,
+          "property": "Status",
+          "key": "status",
+          "taskItemKey": "status"
+        },
+        {
+          "index": 3,
+          "property": "Priority",
+          "key": "priority",
+          "taskItemKey": "priority"
+        },
+        {
+          "index": 4,
+          "property": "Tags",
+          "key": "tags",
+          "taskItemKey": "tags"
+        },
+        {
+          "index": 5,
+          "property": "Time",
+          "key": "time",
+          "taskItemKey": "time"
+        },
+        {
+          "index": 6,
+          "property": "Reminder",
+          "key": "reminder",
+          "taskItemKey": "reminder"
+        },
+        {
+          "index": 7,
+          "property": "Created date",
+          "key": "created-date",
+          "taskItemKey": "createdDate"
+        },
+        {
+          "index": 8,
+          "property": "Start date",
+          "key": "start-date",
+          "taskItemKey": "startDate"
+        },
+        {
+          "index": 9,
+          "property": "Scheduled date",
+          "key": "scheduled-date",
+          "taskItemKey": "scheduledDate"
+        },
+        {
+          "index": 10,
+          "property": "Due date",
+          "key": "due-date",
+          "taskItemKey": "due"
+        },
+        {
+          "index": 11,
+          "property": "Depends on",
+          "key": "depends-on",
+          "taskItemKey": "dependsOn"
+        },
+        {
+          "index": 12,
+          "property": "Completed date",
+          "key": "cancelled-date",
+          "taskItemKey": "cancelledDate"
+        },
+        {
+          "index": 13,
+          "key": "completed-date",
+          "taskItemKey": "completionDate"
+        }
+      ],
+      "hiddenTaskProperties": [],
+      "autoAddUniqueID": false,
+      "uniqueIdCounter": 1,
+      "experimentalFeatures": false,
+      "safeGuardFeature": true,
+      "lastViewHistory": {
+        "viewedType": "kanban",
+        "boardIndex": 0,
+        "settingTab": 0
+      },
+      "boundTaskCompletionToChildTasks": false,
+      "mapView": {
+        "background": "none",
+        "mapOrientation": "hor",
+        "optimizedRender": false,
+        "arrowDirection": "c2p",
+        "animatedEdges": true,
+        "scrollAction": "zoom",
+        "showMinimap": true,
+        "renderVisibleNodes": false,
+        "edgeType": "default"
+      },
+      "enableDragnDropTouch": false
     }
   }
 }

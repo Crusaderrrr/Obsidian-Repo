@@ -1,3 +1,6 @@
+---
+sticker: ""
+---
 # Threads
 - [[00 - Programming MoC|Programming]]
 - [[01 - Personal MoC|Personal]]

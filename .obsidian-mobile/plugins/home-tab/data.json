@@ -22,7 +22,16 @@
   "showShortcuts": true,
   "markdownOnly": false,
   "unresolvedLinks": false,
-  "recentFilesStore": [],
+  "recentFilesStore": [
+    {
+      "filepath": "01 - Areas/00 - Personal/Main.md",
+      "timestamp": 1796168520889
+    },
+    {
+      "filepath": "00 - Map of Content/00 - Programming MoC.md",
+      "timestamp": 1796168512991
+    }
+  ],
   "bookmarkedFileStore": [],
   "searchDelay": 0,
   "replaceNewTabs": true,
