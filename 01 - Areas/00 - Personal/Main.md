@@ -1,5 +1,6 @@
 ---
-sticker: ""
+sticker: lucide//arrow-down
+banner: 04 - Attachments/IMG_3929.jpeg
 ---
 # Threads
 - [[00 - Programming MoC|Programming]]

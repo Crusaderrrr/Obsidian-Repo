@@ -25,11 +25,15 @@
   "recentFilesStore": [
     {
       "filepath": "01 - Areas/00 - Personal/Main.md",
-      "timestamp": 1796168520889
+      "timestamp": 1796168691925
     },
     {
       "filepath": "00 - Map of Content/00 - Programming MoC.md",
-      "timestamp": 1796168512991
+      "timestamp": 1796168689810
+    },
+    {
+      "filepath": "Image.md",
+      "timestamp": 1796168621316
     }
   ],
   "bookmarkedFileStore": [],
