@@ -6,6 +6,8 @@ tags:
   - "#MoC"
 note type: Map of Content
 sticker: emoji//1f4bb
+banner_y: "54"
+banner: 04 - Attachments/florian-olivo-4hbJ-eymZ1o-unsplash.jpg
 ---
 - [[My Roadmap]]
 # General 
@@ -127,6 +129,7 @@ sticker: emoji//1f4bb
 
 # Git 
 - [[00 - Git MoC|Git MoC]]
+- [[GitHub Repos]]
 
 # Interview
 - [[Appearance]]

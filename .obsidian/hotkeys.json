@@ -15,5 +15,16 @@
       ],
       "key": "O"
     }
-  ]
+  ],
+  "obsidian-tasks-plugin:edit-task": [
+    {
+      "modifiers": [
+        "Mod"
+      ],
+      "key": "T"
+    }
+  ],
+  "make-md:mk-blink": [],
+  "workspace:new-tab": [],
+  "switcher:open": []
 }
