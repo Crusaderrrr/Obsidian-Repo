@@ -13,13 +13,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01 - Areas/00 - Personal/Main.md",
+                "file": "Useful AI related sources.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Main"
+              "title": "Useful AI related sources"
             }
           }
         ]
@@ -217,8 +217,9 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "01 - Areas/00 - Personal/Main.md",
     "00 - Map of Content/00 - Programming MoC.md",
+    "Useful AI related sources.md",
+    "01 - Areas/00 - Personal/Main.md",
     "Image.md",
     "04 - Attachments/IMG_3929.jpeg",
     "01 - Areas/00 - Personal/01 Self-improvement MoC.md",
