@@ -106,7 +106,7 @@
         }
       },
       {
-        "id": "58cbfa47d6cc8402",
+        "id": "0dda88ebfc242072",
         "type": "leaf",
         "state": {
           "type": "file-explorer",
@@ -121,7 +121,7 @@
         }
       },
       {
-        "id": "0dda88ebfc242072",
+        "id": "d75f11e9d39409b8",
         "type": "leaf",
         "state": {
           "type": "mk-path-view",
@@ -217,8 +217,8 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "00 - Map of Content/00 - Programming MoC.md",
     "01 - Areas/00 - Personal/Main.md",
+    "00 - Map of Content/00 - Programming MoC.md",
     "Image.md",
     "04 - Attachments/IMG_3929.jpeg",
     "01 - Areas/00 - Personal/01 Self-improvement MoC.md",
