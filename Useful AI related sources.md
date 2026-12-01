@@ -1,1 +1,1 @@
-- Site to get LLM models for local hosting 
+- [Site](https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-GGUF) to get LLM models for local hosting 
