@@ -39,6 +39,20 @@
             "limit": 20,
             "name": "Completed",
             "index": 3
+          },
+          {
+            "id": 3419305986,
+            "index": 4,
+            "colType": "taskStatus",
+            "active": true,
+            "collapsed": false,
+            "name": "Canceled",
+            "datedBasedColumn": {
+              "dateType": "due",
+              "from": "",
+              "to": ""
+            },
+            "taskStatus": "-"
           }
         ],
         "filters": [],
@@ -91,7 +105,7 @@
       "autoAddUniversalDate": true,
       "scanVaultAtStartup": false,
       "realTimeScanning": true,
-      "columnWidth": "400px",
+      "columnWidth": "420px",
       "showHeader": true,
       "showFooter": true,
       "showVerticalScroll": false,

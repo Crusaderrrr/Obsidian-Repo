@@ -30,6 +30,9 @@ sticker: emoji//1f4ad
 - [[Planned to read]]
 
 # Projects
-- [[Trust The Process]]
+- TTP
 - PC Club
 - Start the channel on youtube 
+
+# Self-improvement
+- [[01 Self-improvement MoC|Self-improvement]]

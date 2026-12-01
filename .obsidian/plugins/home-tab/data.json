@@ -24,12 +24,16 @@
   "unresolvedLinks": false,
   "recentFilesStore": [
     {
-      "filepath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
-      "timestamp": 1796141251343
+      "filepath": "01 - Areas/01 - Programming/Git/GitHub Repos.md",
+      "timestamp": 1796144139806
     },
     {
-      "filepath": "01 - Areas/00 - Personal/Main.md",
-      "timestamp": 1796135888498
+      "filepath": "00 - Map of Content/00 - Programming MoC.md",
+      "timestamp": 1796144136104
+    },
+    {
+      "filepath": "00 - Map of Content/01 - Personal MoC.md",
+      "timestamp": 1796144126437
     }
   ],
   "bookmarkedFileStore": [],

@@ -1,10 +1,10 @@
 {
     "VaultName": "Obsidian-Repo",
-    "Modified_at": "2026-12-01T16:17:34",
+    "Modified_at": "2026-12-01T16:58:02",
     "Pending": {
         "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md": [
             {
-                "id": "2013370132",
+                "id": "1128162297",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task додумать что сделать с history tab",
@@ -32,7 +32,7 @@
                 "reminder": ""
             },
             {
-                "id": "1309649857",
+                "id": "1659487235",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Сделать программы тренировок которые будут иметь темплейты тренировок и можно программу по умолчанию выбрать",
@@ -60,7 +60,7 @@
                 "reminder": ""
             },
             {
-                "id": "1069856812",
+                "id": "660201154",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Когда добавляется упражнение с разными хватами в кг и реп записывается значение предыдущего раза, но оно останется неизменным если менять хват, но колонка предыдущего меняется, подумать норм ли так",
@@ -88,7 +88,7 @@
                 "reminder": ""
             },
             {
-                "id": "984245049",
+                "id": "2827065876",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Посмотреть фичи других трекеров и имплементировать необходимые",
@@ -116,7 +116,7 @@
                 "reminder": ""
             },
             {
-                "id": "3822960085",
+                "id": "1806241278",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task если запустил тренировку без темплейта то по её окончанию можно будет применить темплейт на эту тренировку и упражнения которые соответствуют секциям будут в них помещены в порядке секций, если есть упражнение для которого нет секции оно будет добавлено в конец",
@@ -144,7 +144,7 @@
                 "reminder": ""
             },
             {
-                "id": "1774001002",
+                "id": "74748828",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Чекнуть можно ли как-то сделать плавнее загрузку инфы упражнения которое не в кэше",
@@ -172,7 +172,7 @@
                 "reminder": ""
             },
             {
-                "id": "3442839595",
+                "id": "1157060776",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task добавить скелетоны для всех станиц при загрузке, так красивее",
@@ -200,7 +200,7 @@
                 "reminder": ""
             },
             {
-                "id": "3376509087",
+                "id": "1154302124",
                 "legacyId": "",
                 "status": "/",
                 "title": "- [/] #task #landing Склепать лендинговый сайт 🔺",
@@ -232,7 +232,7 @@
                 "reminder": ""
             },
             {
-                "id": "3334640150",
+                "id": "2347607207",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task чекнуть сайт с гайдом к Claude",
@@ -260,7 +260,7 @@
                 "reminder": ""
             },
             {
-                "id": "2330228690",
+                "id": "1417860407",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task посмотреть как можно удобнее организовать todo в обсидиан",
@@ -288,7 +288,7 @@
                 "reminder": ""
             },
             {
-                "id": "1818971880",
+                "id": "2667495589",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task чекнуть видос из [[Telegram BOT]]",
@@ -820,9 +820,9 @@
         "01 - Areas/00 - Personal/00 - Daily Notes/01.06.2025.md": [],
         "01 - Areas/00 - Personal/00 - Daily Notes/01.03.2025.md": [],
         "03 - Telegram/Telegram BOT.md": [],
-        "00 - Map of Content/01 Self-improvement MoC.md": [],
-        "00 - Map of Content/00 - Programming MoC.md": [],
-        "00 - Map of Content/02 - My Ideas MoC.md": []
+        "01 - Areas/00 - Personal/Main.md": [],
+        "01 - Areas/00 - Personal/01 Self-improvement MoC.md": [],
+        "00 - Map of Content/01 - Personal MoC.md": []
     },
     "Completed": {
         "05 - Templates/Telegram Sync.md": [],
@@ -1258,7 +1258,7 @@
         "01 - Areas/00 - Personal/01 - Weekly Notes/W48-2026.md": [],
         "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md": [
             {
-                "id": "2036622721",
+                "id": "1456266240",
                 "legacyId": "",
                 "status": "x",
                 "title": "- [x] #task Дропдаун на … в упражнении и плашку таймера и сеты в самих упражнения (более прозрачные которые не готовы и тусклее) сделать стеклянным в гласс теме ✅ 2026-11-30",
@@ -1359,8 +1359,8 @@
         "01 - Areas/00 - Personal/00 - Daily Notes/01.06.2025.md": [],
         "01 - Areas/00 - Personal/00 - Daily Notes/01.03.2025.md": [],
         "03 - Telegram/Telegram BOT.md": [],
-        "00 - Map of Content/01 Self-improvement MoC.md": [],
-        "00 - Map of Content/00 - Programming MoC.md": [],
-        "00 - Map of Content/02 - My Ideas MoC.md": []
+        "01 - Areas/00 - Personal/Main.md": [],
+        "01 - Areas/00 - Personal/01 Self-improvement MoC.md": [],
+        "00 - Map of Content/01 - Personal MoC.md": []
     }
 }
