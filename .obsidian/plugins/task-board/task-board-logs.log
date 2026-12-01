@@ -1,0 +1,64 @@
+# Task Board Logs
+
+## System Information
+
+- **Obsidian version**: 1.15.1
+- **Installer version**: 1.12.4
+- **Operating system**: Windows 11 Pro 10.0.26300
+- **Use [[Wikilinks]]**: true
+- **Base color scheme**: dark
+- **Community theme**: AnuPpuccin v1.5.0
+- **Snippets enabled**: 5
+- **Plugins installed**: 25
+- **Plugins enabled**: 
+  - Templater v2.12.1
+  - Supercharged Links v0.14.0
+  - Advanced Canvas v5.2.0
+  - Calendar v1.5.10
+  - Code Styler v1.1.7
+  - Dataview v0.5.68
+  - Highlightr v1.2.2
+  - Home tab v1.2.2
+  - Homepage v4.5.0
+  - Kanban v2.0.51
+  - Omnisearch v1.28.2
+  - Outliner v4.9.0
+  - Periodic Notes v0.0.17
+  - Git v2.36.1
+  - Telegram Sync v4.0.0
+  - Code Language Completer v1.1.1
+  - Iconize v2.14.7
+  - Ninja Cursor v0.0.14
+  - Callout Manager v1.1.2
+  - make.md v1.3.5
+  - Style Settings v1.0.9
+  - Tasks v8.7.0
+  - Task Board v1.10.13
+
+## Recent Bug Reports
+
+Timestamp : 2026-12-01T10:22:47
+ID : 145
+Message : 
+Context : RealTimeScanner.ts/initializeTasksCache
+Version : 1.10.13
+
+#### Bug Content
+```log
+No need to worry if this is appearing on the fresh install.
+Error: ENOENT: no such file or directory, open 'C:\THINGS\Obsidian\Obsidian-Repo\.obsidian\plugins\task-board\tasks.json'
+```
+
+-------------
+
+Timestamp : 2026-12-01T10:24:57
+ID : 131
+Message : 
+Context : TaskBoardViewContent.tsx/loading boards and tasks useEffect
+Version : 1.10.13
+
+#### Bug Content
+```log
+No need to worry about this bug, if its appearing on the fresh install.
+Error: ENOENT: no such file or directory, open 'C:\THINGS\Obsidian\Obsidian-Repo\.obsidian\plugins\task-board\tasks.json'
+```

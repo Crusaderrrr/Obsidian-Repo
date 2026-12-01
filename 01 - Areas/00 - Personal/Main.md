@@ -4,4 +4,6 @@
 - [[02 - My Ideas MoC|Ideas]]
 
 # Tasks
-![[Tasks]]
+```dataviewjs
+dv.el("a", "📋 Open Task Board").onclick = () => app.commands.executeCommandById("task-board:open-task-board");
+```
