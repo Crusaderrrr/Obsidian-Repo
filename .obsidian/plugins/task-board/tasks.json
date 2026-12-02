@@ -1,10 +1,10 @@
 {
     "VaultName": "Obsidian-Repo",
-    "Modified_at": "2026-12-01T16:58:02",
+    "Modified_at": "2026-12-02T15:59:56",
     "Pending": {
         "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md": [
             {
-                "id": "1128162297",
+                "id": "254653737",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task додумать что сделать с history tab",
@@ -32,7 +32,7 @@
                 "reminder": ""
             },
             {
-                "id": "1659487235",
+                "id": "2193548579",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Сделать программы тренировок которые будут иметь темплейты тренировок и можно программу по умолчанию выбрать",
@@ -60,7 +60,7 @@
                 "reminder": ""
             },
             {
-                "id": "660201154",
+                "id": "3823254442",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Когда добавляется упражнение с разными хватами в кг и реп записывается значение предыдущего раза, но оно останется неизменным если менять хват, но колонка предыдущего меняется, подумать норм ли так",
@@ -88,7 +88,7 @@
                 "reminder": ""
             },
             {
-                "id": "2827065876",
+                "id": "3125014609",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Посмотреть фичи других трекеров и имплементировать необходимые",
@@ -116,7 +116,7 @@
                 "reminder": ""
             },
             {
-                "id": "1806241278",
+                "id": "1305057393",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task если запустил тренировку без темплейта то по её окончанию можно будет применить темплейт на эту тренировку и упражнения которые соответствуют секциям будут в них помещены в порядке секций, если есть упражнение для которого нет секции оно будет добавлено в конец",
@@ -144,7 +144,7 @@
                 "reminder": ""
             },
             {
-                "id": "74748828",
+                "id": "1076799507",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Чекнуть можно ли как-то сделать плавнее загрузку инфы упражнения которое не в кэше",
@@ -172,7 +172,7 @@
                 "reminder": ""
             },
             {
-                "id": "1157060776",
+                "id": "1158004778",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task добавить скелетоны для всех станиц при загрузке, так красивее",
@@ -200,13 +200,15 @@
                 "reminder": ""
             },
             {
-                "id": "1154302124",
+                "id": "637231474",
                 "legacyId": "",
                 "status": "/",
                 "title": "- [/] #task #landing Склепать лендинговый сайт 🔺",
                 "body": [
                     "\t- [ ] #task decide on the design of the site 🔼",
-                    "\t- [ ] #task plan what services will I offer (site, automation, bots, possibly crms) ⏫"
+                    "\t- [x] #task plan what services will I offer (site, automation, bots, possibly crms) ⏫ ✅ 2026-12-01",
+                    "\t- [ ] #task check the site plan that I will show to claude (remove design part from there since I will be designing, possibly some other parts too)",
+                    "\t- [ ] #task review the Business start plan"
                 ],
                 "time": "",
                 "createdDate": "",
@@ -224,15 +226,15 @@
                 "taskLocation": {
                     "startLine": 12,
                     "startCharIndex": 0,
-                    "endLine": 14,
-                    "endCharIndex": 86
+                    "endLine": 16,
+                    "endCharIndex": 43
                 },
                 "completion": "",
                 "cancelledDate": "",
                 "reminder": ""
             },
             {
-                "id": "2347607207",
+                "id": "2257712474",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task чекнуть сайт с гайдом к Claude",
@@ -250,9 +252,9 @@
                 "dependsOn": [],
                 "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
                 "taskLocation": {
-                    "startLine": 17,
+                    "startLine": 19,
                     "startCharIndex": 0,
-                    "endLine": 17,
+                    "endLine": 19,
                     "endCharIndex": 43
                 },
                 "completion": "",
@@ -260,7 +262,7 @@
                 "reminder": ""
             },
             {
-                "id": "1417860407",
+                "id": "586874288",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task посмотреть как можно удобнее организовать todo в обсидиан",
@@ -278,9 +280,9 @@
                 "dependsOn": [],
                 "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
                 "taskLocation": {
-                    "startLine": 18,
+                    "startLine": 20,
                     "startCharIndex": 0,
-                    "endLine": 18,
+                    "endLine": 20,
                     "endCharIndex": 69
                 },
                 "completion": "",
@@ -288,7 +290,7 @@
                 "reminder": ""
             },
             {
-                "id": "2667495589",
+                "id": "888157729",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task чекнуть видос из [[Telegram BOT]]",
@@ -306,9 +308,9 @@
                 "dependsOn": [],
                 "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
                 "taskLocation": {
-                    "startLine": 19,
+                    "startLine": 21,
                     "startCharIndex": 0,
-                    "endLine": 19,
+                    "endLine": 21,
                     "endCharIndex": 45
                 },
                 "completion": "",
@@ -675,7 +677,6 @@
         "01 - Areas/01 - Programming/AI/Agents.md": [],
         "01 - Areas/01 - Programming/Automatization/n8n.md": [],
         "01 - Areas/02 - Projects/GH Archive parser/GHA plan.md": [],
-        "01 - Areas/02 - Projects/TTP/TTP Kanban.md": [],
         "01 - Areas/02 - Projects/Course Projects/Task 4/Task 4(1).md": [],
         "01 - Areas/02 - Projects/Course Projects/Final Project/API Endpoints.md": [],
         "01 - Areas/02 - Projects/Course Projects/Final Project/Final Project.md": [],
@@ -736,7 +737,6 @@
         "01 - Areas/00 - Personal/Content/Осознанность выбора.md": [],
         "01 - Areas/00 - Personal/Content/Иерархия в реальном мире.md": [],
         "01 - Areas/00 - Personal/Content/Wanna buy.md": [],
-        "01 - Areas/00 - Personal/Content/Trust The Process.md": [],
         "01 - Areas/00 - Personal/Content/Hollow Knight Platinum plan.md": [],
         "01 - Areas/00 - Personal/Content/Irezumi.md": [],
         "01 - Areas/00 - Personal/Content/How to be a good programmer.md": [],
@@ -819,10 +819,9 @@
         "01 - Areas/00 - Personal/00 - Daily Notes/01.04.2025.md": [],
         "01 - Areas/00 - Personal/00 - Daily Notes/01.06.2025.md": [],
         "01 - Areas/00 - Personal/00 - Daily Notes/01.03.2025.md": [],
-        "03 - Telegram/Telegram BOT.md": [],
-        "01 - Areas/00 - Personal/Main.md": [],
         "01 - Areas/00 - Personal/01 Self-improvement MoC.md": [],
-        "00 - Map of Content/01 - Personal MoC.md": []
+        "00 - Map of Content/01 - Personal MoC.md": [],
+        "00 - Map of Content/00 - Programming MoC.md": []
     },
     "Completed": {
         "05 - Templates/Telegram Sync.md": [],
@@ -1184,7 +1183,6 @@
         "01 - Areas/01 - Programming/AI/Agents.md": [],
         "01 - Areas/01 - Programming/Automatization/n8n.md": [],
         "01 - Areas/02 - Projects/GH Archive parser/GHA plan.md": [],
-        "01 - Areas/02 - Projects/TTP/TTP Kanban.md": [],
         "01 - Areas/02 - Projects/Course Projects/Task 4/Task 4(1).md": [],
         "01 - Areas/02 - Projects/Course Projects/Final Project/API Endpoints.md": [],
         "01 - Areas/02 - Projects/Course Projects/Final Project/Final Project.md": [],
@@ -1245,7 +1243,6 @@
         "01 - Areas/00 - Personal/Content/Осознанность выбора.md": [],
         "01 - Areas/00 - Personal/Content/Иерархия в реальном мире.md": [],
         "01 - Areas/00 - Personal/Content/Wanna buy.md": [],
-        "01 - Areas/00 - Personal/Content/Trust The Process.md": [],
         "01 - Areas/00 - Personal/Content/Hollow Knight Platinum plan.md": [],
         "01 - Areas/00 - Personal/Content/Irezumi.md": [],
         "01 - Areas/00 - Personal/Content/How to be a good programmer.md": [],
@@ -1258,7 +1255,7 @@
         "01 - Areas/00 - Personal/01 - Weekly Notes/W48-2026.md": [],
         "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md": [
             {
-                "id": "1456266240",
+                "id": "2036433504",
                 "legacyId": "",
                 "status": "x",
                 "title": "- [x] #task Дропдаун на … в упражнении и плашку таймера и сеты в самих упражнения (более прозрачные которые не готовы и тусклее) сделать стеклянным в гласс теме ✅ 2026-11-30",
@@ -1358,9 +1355,8 @@
         "01 - Areas/00 - Personal/00 - Daily Notes/01.04.2025.md": [],
         "01 - Areas/00 - Personal/00 - Daily Notes/01.06.2025.md": [],
         "01 - Areas/00 - Personal/00 - Daily Notes/01.03.2025.md": [],
-        "03 - Telegram/Telegram BOT.md": [],
-        "01 - Areas/00 - Personal/Main.md": [],
         "01 - Areas/00 - Personal/01 Self-improvement MoC.md": [],
-        "00 - Map of Content/01 - Personal MoC.md": []
+        "00 - Map of Content/01 - Personal MoC.md": [],
+        "00 - Map of Content/00 - Programming MoC.md": []
     }
 }
