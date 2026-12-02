@@ -1,10 +1,10 @@
 {
     "VaultName": "Main Vault",
-    "Modified_at": "2026-12-02T18:15:13",
+    "Modified_at": "2026-12-02T21:56:34",
     "Pending": {
         "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md": [
             {
-                "id": "1136896314",
+                "id": "3741972619",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task додумать что сделать с history tab",
@@ -32,7 +32,7 @@
                 "reminder": ""
             },
             {
-                "id": "319291358",
+                "id": "1037638081",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Сделать программы тренировок которые будут иметь темплейты тренировок и можно программу по умолчанию выбрать",
@@ -60,7 +60,7 @@
                 "reminder": ""
             },
             {
-                "id": "3014520332",
+                "id": "1534578660",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Когда добавляется упражнение с разными хватами в кг и реп записывается значение предыдущего раза, но оно останется неизменным если менять хват, но колонка предыдущего меняется, подумать норм ли так",
@@ -88,7 +88,7 @@
                 "reminder": ""
             },
             {
-                "id": "1036058055",
+                "id": "3829861786",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Посмотреть фичи других трекеров и имплементировать необходимые",
@@ -116,7 +116,7 @@
                 "reminder": ""
             },
             {
-                "id": "2805133715",
+                "id": "3536146965",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task если запустил тренировку без темплейта то по её окончанию можно будет применить темплейт на эту тренировку и упражнения которые соответствуют секциям будут в них помещены в порядке секций, если есть упражнение для которого нет секции оно будет добавлено в конец",
@@ -144,7 +144,7 @@
                 "reminder": ""
             },
             {
-                "id": "457727644",
+                "id": "760194120",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Чекнуть можно ли как-то сделать плавнее загрузку инфы упражнения которое не в кэше",
@@ -172,7 +172,7 @@
                 "reminder": ""
             },
             {
-                "id": "3223062440",
+                "id": "4067785545",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task добавить скелетоны для всех станиц при загрузке, так красивее",
@@ -200,7 +200,7 @@
                 "reminder": ""
             },
             {
-                "id": "4229750407",
+                "id": "1315420008",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task В календаре отображать темплейт который был использован для тренировки (либо какой-то отдельный индикатор либо что-то другое)",
@@ -228,7 +228,7 @@
                 "reminder": ""
             },
             {
-                "id": "4045194527",
+                "id": "3291369980",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Add the possibility to close some menus by swiping down from the top side of the menu ⏫",
@@ -256,7 +256,7 @@
                 "reminder": ""
             },
             {
-                "id": "527252920",
+                "id": "455159513",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Remove scroll bars ⏫",
@@ -284,7 +284,35 @@
                 "reminder": ""
             },
             {
-                "id": "1186445160",
+                "id": "2230719912",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task Migrate some components to glisse from [[Telegram Bot]] 🔺",
+                "body": [],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 1,
+                "dependsOn": [],
+                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
+                "taskLocation": {
+                    "startLine": 13,
+                    "startCharIndex": 0,
+                    "endLine": 13,
+                    "endCharIndex": 70
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "1756829951",
                 "legacyId": "",
                 "status": "/",
                 "title": "- [/] #task #landing Склепать лендинговый сайт 🔺",
@@ -308,9 +336,9 @@
                 "dependsOn": [],
                 "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
                 "taskLocation": {
-                    "startLine": 15,
+                    "startLine": 16,
                     "startCharIndex": 0,
-                    "endLine": 19,
+                    "endLine": 20,
                     "endCharIndex": 43
                 },
                 "completion": "",
@@ -318,7 +346,7 @@
                 "reminder": ""
             },
             {
-                "id": "46704280",
+                "id": "3601809997",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task чекнуть сайт с гайдом к Claude",
@@ -336,9 +364,9 @@
                 "dependsOn": [],
                 "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
                 "taskLocation": {
-                    "startLine": 22,
+                    "startLine": 23,
                     "startCharIndex": 0,
-                    "endLine": 22,
+                    "endLine": 23,
                     "endCharIndex": 43
                 },
                 "completion": "",
@@ -346,7 +374,7 @@
                 "reminder": ""
             },
             {
-                "id": "1514273959",
+                "id": "3775180198",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task посмотреть как можно удобнее организовать todo в обсидиан",
@@ -364,9 +392,9 @@
                 "dependsOn": [],
                 "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
                 "taskLocation": {
-                    "startLine": 23,
+                    "startLine": 24,
                     "startCharIndex": 0,
-                    "endLine": 23,
+                    "endLine": 24,
                     "endCharIndex": 69
                 },
                 "completion": "",
@@ -374,7 +402,7 @@
                 "reminder": ""
             },
             {
-                "id": "217457342",
+                "id": "4029134152",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task чекнуть видос из [[Telegram BOT]]",
@@ -392,9 +420,9 @@
                 "dependsOn": [],
                 "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
                 "taskLocation": {
-                    "startLine": 24,
+                    "startLine": 25,
                     "startCharIndex": 0,
-                    "endLine": 24,
+                    "endLine": 25,
                     "endCharIndex": 45
                 },
                 "completion": "",
@@ -14506,7 +14534,7 @@
         ],
         "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md": [
             {
-                "id": "2789570103",
+                "id": "3116052359",
                 "legacyId": "",
                 "status": "x",
                 "title": "- [x] #task Дропдаун на … в упражнении и плашку таймера и сеты в самих упражнения (более прозрачные которые не готовы и тусклее) сделать стеклянным в гласс теме ✅ 2026-11-30",

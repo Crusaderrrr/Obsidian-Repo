@@ -21,8 +21,19 @@
               "icon": "lucide-file",
               "title": "Main"
             }
+          },
+          {
+            "id": "5945418826f629b4",
+            "type": "leaf",
+            "state": {
+              "type": "task-board-view",
+              "state": {},
+              "icon": "brick-wall",
+              "title": "Task Board"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -215,10 +226,11 @@
       "task-board:Open task board": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "5945418826f629b4",
   "lastOpenFiles": [
-    "01 - Areas/00 - Personal/Main.md",
     "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
+    "03 - Telegram/Telegram BOT.md",
+    "01 - Areas/00 - Personal/Main.md",
     "Useful AI related sources.md",
     "00 - Map of Content/00 - Programming MoC.md",
     "Image.md",
@@ -230,7 +242,6 @@
     "01 - Areas/00 - Personal/00 - Daily Notes/30.11.2026.md",
     "01 - Areas/00 - Personal/01 - Weekly Notes/W48-2026.md",
     "01 - Areas/00 - Personal/Content/Hollow Knight Platinum plan.md",
-    "03 - Telegram/Telegram BOT.md",
     "05 - Templates/Weekly Note Template.md",
     "05 - Templates/Daily Note Template.md",
     "01 - Areas/00 - Personal/00 - Daily Notes/18.11.2026.md",
