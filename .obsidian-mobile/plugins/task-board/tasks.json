@@ -1,10 +1,10 @@
 {
     "VaultName": "Main Vault",
-    "Modified_at": "2026-12-02T21:56:34",
+    "Modified_at": "2026-12-03T19:00:05",
     "Pending": {
         "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md": [
             {
-                "id": "3741972619",
+                "id": "2374265385",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task додумать что сделать с history tab",
@@ -32,7 +32,7 @@
                 "reminder": ""
             },
             {
-                "id": "1037638081",
+                "id": "2914053596",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Сделать программы тренировок которые будут иметь темплейты тренировок и можно программу по умолчанию выбрать",
@@ -60,7 +60,7 @@
                 "reminder": ""
             },
             {
-                "id": "1534578660",
+                "id": "3190229386",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Когда добавляется упражнение с разными хватами в кг и реп записывается значение предыдущего раза, но оно останется неизменным если менять хват, но колонка предыдущего меняется, подумать норм ли так",
@@ -88,7 +88,7 @@
                 "reminder": ""
             },
             {
-                "id": "3829861786",
+                "id": "69601485",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Посмотреть фичи других трекеров и имплементировать необходимые",
@@ -116,7 +116,7 @@
                 "reminder": ""
             },
             {
-                "id": "3536146965",
+                "id": "1610946851",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task если запустил тренировку без темплейта то по её окончанию можно будет применить темплейт на эту тренировку и упражнения которые соответствуют секциям будут в них помещены в порядке секций, если есть упражнение для которого нет секции оно будет добавлено в конец",
@@ -144,7 +144,7 @@
                 "reminder": ""
             },
             {
-                "id": "760194120",
+                "id": "1783035395",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Чекнуть можно ли как-то сделать плавнее загрузку инфы упражнения которое не в кэше",
@@ -172,7 +172,7 @@
                 "reminder": ""
             },
             {
-                "id": "4067785545",
+                "id": "2696399147",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task добавить скелетоны для всех станиц при загрузке, так красивее",
@@ -200,7 +200,7 @@
                 "reminder": ""
             },
             {
-                "id": "1315420008",
+                "id": "885406395",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task В календаре отображать темплейт который был использован для тренировки (либо какой-то отдельный индикатор либо что-то другое)",
@@ -228,91 +228,7 @@
                 "reminder": ""
             },
             {
-                "id": "3291369980",
-                "legacyId": "",
-                "status": " ",
-                "title": "- [ ] #task Add the possibility to close some menus by swiping down from the top side of the menu ⏫",
-                "body": [],
-                "time": "",
-                "createdDate": "",
-                "startDate": "",
-                "scheduledDate": "",
-                "due": "",
-                "tags": [
-                    "#task"
-                ],
-                "frontmatterTags": [],
-                "priority": 2,
-                "dependsOn": [],
-                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
-                "taskLocation": {
-                    "startLine": 11,
-                    "startCharIndex": 0,
-                    "endLine": 11,
-                    "endCharIndex": 99
-                },
-                "completion": "",
-                "cancelledDate": "",
-                "reminder": ""
-            },
-            {
-                "id": "455159513",
-                "legacyId": "",
-                "status": " ",
-                "title": "- [ ] #task Remove scroll bars ⏫",
-                "body": [],
-                "time": "",
-                "createdDate": "",
-                "startDate": "",
-                "scheduledDate": "",
-                "due": "",
-                "tags": [
-                    "#task"
-                ],
-                "frontmatterTags": [],
-                "priority": 2,
-                "dependsOn": [],
-                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
-                "taskLocation": {
-                    "startLine": 12,
-                    "startCharIndex": 0,
-                    "endLine": 12,
-                    "endCharIndex": 32
-                },
-                "completion": "",
-                "cancelledDate": "",
-                "reminder": ""
-            },
-            {
-                "id": "2230719912",
-                "legacyId": "",
-                "status": " ",
-                "title": "- [ ] #task Migrate some components to glisse from [[Telegram Bot]] 🔺",
-                "body": [],
-                "time": "",
-                "createdDate": "",
-                "startDate": "",
-                "scheduledDate": "",
-                "due": "",
-                "tags": [
-                    "#task"
-                ],
-                "frontmatterTags": [],
-                "priority": 1,
-                "dependsOn": [],
-                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
-                "taskLocation": {
-                    "startLine": 13,
-                    "startCharIndex": 0,
-                    "endLine": 13,
-                    "endCharIndex": 70
-                },
-                "completion": "",
-                "cancelledDate": "",
-                "reminder": ""
-            },
-            {
-                "id": "1756829951",
+                "id": "1460753681",
                 "legacyId": "",
                 "status": "/",
                 "title": "- [/] #task #landing Склепать лендинговый сайт 🔺",
@@ -320,7 +236,9 @@
                     "\t- [/] #task decide on the design of the site 🔼",
                     "\t- [x] #task plan what services will I offer (site, automation, bots, possibly crms) ⏫ ✅ 2026-12-01",
                     "\t- [ ] #task check the site plan that I will show to claude (remove design part from there since I will be designing, possibly some other parts too)",
-                    "\t- [ ] #task review the Business start plan"
+                    "\t- [ ] #task review the Business start plan",
+                    "\t- [ ] #task Найти сервис где буду хостить ⏫",
+                    "\t- [ ] #task Придумать имя и найти домен ⏫"
                 ],
                 "time": "",
                 "createdDate": "",
@@ -336,17 +254,17 @@
                 "dependsOn": [],
                 "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
                 "taskLocation": {
-                    "startLine": 16,
+                    "startLine": 17,
                     "startCharIndex": 0,
-                    "endLine": 20,
-                    "endCharIndex": 43
+                    "endLine": 23,
+                    "endCharIndex": 42
                 },
                 "completion": "",
                 "cancelledDate": "",
                 "reminder": ""
             },
             {
-                "id": "3601809997",
+                "id": "737670615",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task чекнуть сайт с гайдом к Claude",
@@ -364,9 +282,9 @@
                 "dependsOn": [],
                 "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
                 "taskLocation": {
-                    "startLine": 23,
+                    "startLine": 26,
                     "startCharIndex": 0,
-                    "endLine": 23,
+                    "endLine": 26,
                     "endCharIndex": 43
                 },
                 "completion": "",
@@ -374,35 +292,7 @@
                 "reminder": ""
             },
             {
-                "id": "3775180198",
-                "legacyId": "",
-                "status": " ",
-                "title": "- [ ] #task посмотреть как можно удобнее организовать todo в обсидиан",
-                "body": [],
-                "time": "",
-                "createdDate": "",
-                "startDate": "",
-                "scheduledDate": "",
-                "due": "",
-                "tags": [
-                    "#task"
-                ],
-                "frontmatterTags": [],
-                "priority": 0,
-                "dependsOn": [],
-                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
-                "taskLocation": {
-                    "startLine": 24,
-                    "startCharIndex": 0,
-                    "endLine": 24,
-                    "endCharIndex": 69
-                },
-                "completion": "",
-                "cancelledDate": "",
-                "reminder": ""
-            },
-            {
-                "id": "4029134152",
+                "id": "4027711259",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task чекнуть видос из [[Telegram BOT]]",
@@ -420,9 +310,9 @@
                 "dependsOn": [],
                 "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
                 "taskLocation": {
-                    "startLine": 25,
+                    "startLine": 28,
                     "startCharIndex": 0,
-                    "endLine": 25,
+                    "endLine": 28,
                     "endCharIndex": 45
                 },
                 "completion": "",
@@ -9784,8 +9674,7 @@
         "02 - Books/library/1984.md": [],
         "02 - Books/library/Записки из подполья.md": [],
         "02 - Books/library/Clean Code Book.md": [],
-        "Image.md": [],
-        "Useful AI related sources.md": []
+        "03 - Telegram/Telegram BOT.md": []
     },
     "Completed": {
         "05 - Templates/Gym Upper Body.md": [],
@@ -14534,7 +14423,7 @@
         ],
         "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md": [
             {
-                "id": "3116052359",
+                "id": "3716698498",
                 "legacyId": "",
                 "status": "x",
                 "title": "- [x] #task Дропдаун на … в упражнении и плашку таймера и сеты в самих упражнения (более прозрачные которые не готовы и тусклее) сделать стеклянным в гласс теме ✅ 2026-11-30",
@@ -14558,6 +14447,146 @@
                     "endCharIndex": 173
                 },
                 "completion": "2026-11-30",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "3484303489",
+                "legacyId": "",
+                "status": "x",
+                "title": "- [x] #task Add the possibility to close some menus by swiping down from the top side of the menu ⏫",
+                "body": [],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 2,
+                "dependsOn": [],
+                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
+                "taskLocation": {
+                    "startLine": 11,
+                    "startCharIndex": 0,
+                    "endLine": 11,
+                    "endCharIndex": 99
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "584517017",
+                "legacyId": "",
+                "status": "x",
+                "title": "- [x] #task Remove scroll bars ⏫",
+                "body": [],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 2,
+                "dependsOn": [],
+                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
+                "taskLocation": {
+                    "startLine": 12,
+                    "startCharIndex": 0,
+                    "endLine": 12,
+                    "endCharIndex": 32
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "4109981532",
+                "legacyId": "",
+                "status": "x",
+                "title": "- [x] #task Migrate some components to glisse from [[Telegram Bot]] 🔺",
+                "body": [],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 1,
+                "dependsOn": [],
+                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
+                "taskLocation": {
+                    "startLine": 13,
+                    "startCharIndex": 0,
+                    "endLine": 13,
+                    "endCharIndex": 70
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "2585544896",
+                "legacyId": "",
+                "status": "x",
+                "title": "- [x] #task resolve bugs with the app: when many exercises buttons below become smaller; complete them button in the end of the workout - fix color; the animation on app startup is buggy 🔺",
+                "body": [],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 1,
+                "dependsOn": [],
+                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
+                "taskLocation": {
+                    "startLine": 14,
+                    "startCharIndex": 0,
+                    "endLine": 14,
+                    "endCharIndex": 189
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "3562795882",
+                "legacyId": "",
+                "status": "x",
+                "title": "- [x] #task посмотреть как можно удобнее организовать todo в обсидиан",
+                "body": [],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
+                "taskLocation": {
+                    "startLine": 27,
+                    "startCharIndex": 0,
+                    "endLine": 27,
+                    "endCharIndex": 69
+                },
+                "completion": "",
                 "cancelledDate": "",
                 "reminder": ""
             }
@@ -16251,7 +16280,6 @@
         "02 - Books/library/1984.md": [],
         "02 - Books/library/Записки из подполья.md": [],
         "02 - Books/library/Clean Code Book.md": [],
-        "Image.md": [],
-        "Useful AI related sources.md": []
+        "03 - Telegram/Telegram BOT.md": []
     }
 }
