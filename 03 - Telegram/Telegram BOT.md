@@ -28,3 +28,9 @@ npx claude-code-templates@latest --hook security/skill-shell-guard
 https://www.aitmpl.com/component/hooks/security/skill-shell-guard
 
 Дата: 01-12-2026 | Время: 57:18
+
+***
+
+https://glisse.kelvinzhang.com/ - iOS 26 glass theme for react
+
+Дата: 02-12-2026 | Время: 54:36

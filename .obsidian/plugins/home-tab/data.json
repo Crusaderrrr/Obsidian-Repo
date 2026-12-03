@@ -24,16 +24,20 @@
   "unresolvedLinks": false,
   "recentFilesStore": [
     {
-      "filepath": "01 - Areas/00 - Personal/Main.md",
-      "timestamp": 1796227191690
-    },
-    {
       "filepath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
-      "timestamp": 1796162371768
+      "timestamp": 1796259252653
     },
     {
-      "filepath": "01 - Areas/01 - Programming/Git/GitHub Repos.md",
-      "timestamp": 1796162367016
+      "filepath": "03 - Telegram/Telegram BOT.md",
+      "timestamp": 1796255156224
+    },
+    {
+      "filepath": "01 - Areas/00 - Personal/Main.md",
+      "timestamp": 1796255101255
+    },
+    {
+      "filepath": "01 - Areas/01 - Programming/AI/Useful AI related sources.md",
+      "timestamp": 1796255100407
     }
   ],
   "bookmarkedFileStore": [],
