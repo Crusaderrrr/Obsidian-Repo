@@ -21,19 +21,8 @@
               "icon": "lucide-file",
               "title": "Main"
             }
-          },
-          {
-            "id": "5945418826f629b4",
-            "type": "leaf",
-            "state": {
-              "type": "task-board-view",
-              "state": {},
-              "icon": "brick-wall",
-              "title": "Task Board"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -117,7 +106,7 @@
         }
       },
       {
-        "id": "24c9a6bf1d23b3ba",
+        "id": "12f5d1e12fb66999",
         "type": "leaf",
         "state": {
           "type": "file-explorer",
@@ -132,7 +121,7 @@
         }
       },
       {
-        "id": "12f5d1e12fb66999",
+        "id": "a44ba0950d583536",
         "type": "leaf",
         "state": {
           "type": "mk-path-view",
@@ -226,7 +215,7 @@
       "task-board:Open task board": false
     }
   },
-  "active": "5945418826f629b4",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
     "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
     "03 - Telegram/Telegram BOT.md",
