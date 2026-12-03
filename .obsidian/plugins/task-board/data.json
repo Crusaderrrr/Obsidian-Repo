@@ -5,21 +5,30 @@
       {
         "columns": [
           {
-            "id": 1862761243,
-            "colType": "undated",
+            "id": 1695720522,
+            "index": 1,
+            "colType": "taskStatus",
             "active": true,
             "collapsed": false,
             "name": "Backlog",
-            "index": 1,
             "datedBasedColumn": {
               "dateType": "due",
-              "from": 0,
-              "to": 0
-            }
+              "from": "",
+              "to": ""
+            },
+            "taskStatus": " ",
+            "sortCriteria": [
+              {
+                "criteria": "priority",
+                "order": "desc",
+                "priority": 1,
+                "uid": "2451190096"
+              }
+            ]
           },
           {
             "id": 1703918057,
-            "index": 2,
+            "index": 3,
             "colType": "taskStatus",
             "active": true,
             "collapsed": false,
@@ -38,11 +47,11 @@
             "collapsed": false,
             "limit": 20,
             "name": "Completed",
-            "index": 3
+            "index": 4
           },
           {
             "id": 3419305986,
-            "index": 4,
+            "index": 5,
             "colType": "taskStatus",
             "active": true,
             "collapsed": false,
@@ -64,8 +73,8 @@
         "showFilteredTags": true,
         "hideEmptyColumns": false,
         "taskCount": {
-          "pending": 11,
-          "completed": 1
+          "pending": 14,
+          "completed": 2
         }
       }
     ],
