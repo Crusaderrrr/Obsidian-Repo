@@ -13,27 +13,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01 - Areas/00 - Personal/Main.md",
+                "file": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Main"
-            }
-          },
-          {
-            "id": "28227038c2f165f2",
-            "type": "leaf",
-            "state": {
-              "type": "task-board-view",
-              "state": {},
-              "icon": "brick-wall",
-              "title": "Task Board"
+              "title": "W49-2026"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -226,10 +215,10 @@
       "task-board:Open task board": false
     }
   },
-  "active": "28227038c2f165f2",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
     "01 - Areas/00 - Personal/Main.md",
+    "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
     "01 - Areas/01 - Programming/AI/Useful AI related sources.md",
     "04 - Attachments/Image.md",
     "03 - Telegram/Telegram BOT.md",
