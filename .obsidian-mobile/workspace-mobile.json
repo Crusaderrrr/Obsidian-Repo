@@ -13,27 +13,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01 - Areas/00 - Personal/Main.md",
+                "file": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Main"
-            }
-          },
-          {
-            "id": "5945418826f629b4",
-            "type": "leaf",
-            "state": {
-              "type": "task-board-view",
-              "state": {},
-              "icon": "brick-wall",
-              "title": "Task Board"
+              "title": "W49-2026"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -117,7 +106,7 @@
         }
       },
       {
-        "id": "24c9a6bf1d23b3ba",
+        "id": "a44ba0950d583536",
         "type": "leaf",
         "state": {
           "type": "file-explorer",
@@ -132,7 +121,7 @@
         }
       },
       {
-        "id": "12f5d1e12fb66999",
+        "id": "2a7707b8c17f3d32",
         "type": "leaf",
         "state": {
           "type": "mk-path-view",
@@ -226,11 +215,13 @@
       "task-board:Open task board": false
     }
   },
-  "active": "5945418826f629b4",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
-    "03 - Telegram/Telegram BOT.md",
     "01 - Areas/00 - Personal/Main.md",
+    "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
+    "01 - Areas/01 - Programming/AI/Useful AI related sources.md",
+    "04 - Attachments/Image.md",
+    "03 - Telegram/Telegram BOT.md",
     "Useful AI related sources.md",
     "00 - Map of Content/00 - Programming MoC.md",
     "Image.md",
@@ -257,9 +248,7 @@
     "04 - Attachments/Pasted image 20261104140256.png",
     "04 - Attachments/Pasted image 20261104133247.png",
     "01 - Areas/00 - Personal/00 - Daily Notes/30.10.2026.md",
-    "01 - Areas/02 - Projects/TTP/TTP Kanban.md",
     "01 - Areas/02 - Projects/TTP",
-    "01 - Areas/00 - Personal/Content/Trust The Process.md",
     "04 - Attachments/Pasted image 20261028143333.png",
     "04 - Attachments/Pasted image 20261028143214.png",
     "01 - Areas/02 - Projects/GH Archive parser",
