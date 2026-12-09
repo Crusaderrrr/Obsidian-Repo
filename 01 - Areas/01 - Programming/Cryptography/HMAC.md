@@ -1,4 +1,4 @@
-**Hash-based Message Authentication Code** this is a construction that combines a hash function with a secret key to provide both message integrity and and [[Authentication and Authorization||authentication]]. 
+**Hash-based Message Authentication Code** this is a construction that combines a hash function with a secret key to provide both message integrity and [[Authentication and Authorization||authentication]]. 
 
 *Plain hashing* only tells us the data hasn't changed, *HMAC* also tells who sent it.
 

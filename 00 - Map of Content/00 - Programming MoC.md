@@ -22,7 +22,7 @@ banner: 04 - Attachments/florian-olivo-4hbJ-eymZ1o-unsplash.jpg
 - [[Память]]
 - [[Magic numbers]]
 - [[Deployment]]
-- [[How transactions work]]
+- [[How money transactions work]]
 - [[Real Workflow]]
 - [[Optimistic and Pessimistic locking]]
 - [[SOAP]]
@@ -32,6 +32,7 @@ banner: 04 - Attachments/florian-olivo-4hbJ-eymZ1o-unsplash.jpg
 - [[Composition over inheritance principle]]
 - [[grep]]
 - [[XML vs HTML vs XHTML]]
+- [[VPS]]
 
 # AI
 - [[Mastering Claude Code]]
