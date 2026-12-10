@@ -1,6 +1,6 @@
 {
     "VaultName": "Obsidian-Repo",
-    "Modified_at": "2026-12-10T13:23:34",
+    "Modified_at": "2026-12-10T16:30:41",
     "Pending": {
         "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md": [
             {
@@ -501,7 +501,6 @@
         "01 - Areas/01 - Programming/Git/Git Basic Commands.md": [],
         "01 - Areas/01 - Programming/Git/Detecting errors using Git.md": [],
         "01 - Areas/01 - Programming/Git/Git bash.md": [],
-        "01 - Areas/01 - Programming/Git/00 - Git MoC.md": [],
         "01 - Areas/01 - Programming/Algorithms/Код Хаффмана.md": [],
         "01 - Areas/01 - Programming/Algorithms/О-большое.md": [],
         "01 - Areas/01 - Programming/Algorithms/Sum two nums.md": [],
@@ -708,7 +707,8 @@
         "01 - Areas/00 - Personal/Content/Hollow Knight Platinum plan.md": [],
         "01 - Areas/01 - Programming/Programming Content/My Roadmap.md": [],
         "01 - Areas/01 - Programming/Programming Content/Scaling.md": [],
-        "00 - Map of Content/00 - Programming MoC.md": []
+        "00 - Map of Content/00 - Programming MoC.md": [],
+        "01 - Areas/01 - Programming/Programming Content/Basics for Architecture.md": []
     },
     "Completed": {
         "05 - Templates/Telegram Sync.md": [],
@@ -1004,7 +1004,6 @@
         "01 - Areas/01 - Programming/Git/Git Basic Commands.md": [],
         "01 - Areas/01 - Programming/Git/Detecting errors using Git.md": [],
         "01 - Areas/01 - Programming/Git/Git bash.md": [],
-        "01 - Areas/01 - Programming/Git/00 - Git MoC.md": [],
         "01 - Areas/01 - Programming/Algorithms/Код Хаффмана.md": [],
         "01 - Areas/01 - Programming/Algorithms/О-большое.md": [],
         "01 - Areas/01 - Programming/Algorithms/Sum two nums.md": [],
@@ -1689,6 +1688,7 @@
         "01 - Areas/00 - Personal/Content/Hollow Knight Platinum plan.md": [],
         "01 - Areas/01 - Programming/Programming Content/My Roadmap.md": [],
         "01 - Areas/01 - Programming/Programming Content/Scaling.md": [],
-        "00 - Map of Content/00 - Programming MoC.md": []
+        "00 - Map of Content/00 - Programming MoC.md": [],
+        "01 - Areas/01 - Programming/Programming Content/Basics for Architecture.md": []
     }
 }

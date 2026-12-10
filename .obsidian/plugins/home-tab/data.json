@@ -24,29 +24,29 @@
   "unresolvedLinks": false,
   "recentFilesStore": [
     {
-      "filepath": "01 - Areas/01 - Programming/Programming Content/Basics for Architecture.md",
-      "timestamp": 1796909225821
+      "filepath": "Cherry-pick.md",
+      "timestamp": 1796919469311
+    },
+    {
+      "filepath": "01 - Areas/01 - Programming/Git/00 - Git MoC.md",
+      "timestamp": 1796919459656
     },
     {
       "filepath": "00 - Map of Content/00 - Programming MoC.md",
-      "timestamp": 1796909223066
+      "timestamp": 1796919453642
     },
     {
       "filepath": "01 - Areas/01 - Programming/Programming Content/Load Balancing.md",
-      "timestamp": 1796908749680
+      "timestamp": 1796918906440
     },
     {
-      "filepath": "01 - Areas/01 - Programming/Programming Content/Scaling.md",
-      "timestamp": 1796906181392
-    },
-    {
-      "filepath": "01 - Areas/01 - Programming/Languages/GraphQL.md",
-      "timestamp": 1796905623788
+      "filepath": "01 - Areas/00 - Personal/Main.md",
+      "timestamp": 1796918902906
     }
   ],
   "bookmarkedFileStore": [],
   "searchDelay": 0,
-  "replaceNewTabs": true,
+  "replaceNewTabs": false,
   "newTabOnStart": false,
   "closePreviousSessionTabs": false,
   "omnisearch": false,

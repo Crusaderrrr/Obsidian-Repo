@@ -17,3 +17,4 @@ note type: Map of Content
 - [[Git Email]]
 - [[Git Reset]]
 - [[Git rerere]]
+- [[Cherry-pick]]
