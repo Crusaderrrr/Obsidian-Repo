@@ -1,6 +1,6 @@
 {
     "VaultName": "Obsidian-Repo",
-    "Modified_at": "2026-12-09T14:03:03",
+    "Modified_at": "2026-12-10T13:08:37",
     "Pending": {
         "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md": [
             {
@@ -707,6 +707,7 @@
         "04 - Attachments/Image.md": [],
         "01 - Areas/00 - Personal/Content/Hollow Knight Platinum plan.md": [],
         "01 - Areas/01 - Programming/Programming Content/My Roadmap.md": [],
+        "01 - Areas/01 - Programming/Programming Content/Scaling.md": [],
         "00 - Map of Content/00 - Programming MoC.md": []
     },
     "Completed": {
@@ -1687,6 +1688,7 @@
         "04 - Attachments/Image.md": [],
         "01 - Areas/00 - Personal/Content/Hollow Knight Platinum plan.md": [],
         "01 - Areas/01 - Programming/Programming Content/My Roadmap.md": [],
+        "01 - Areas/01 - Programming/Programming Content/Scaling.md": [],
         "00 - Map of Content/00 - Programming MoC.md": []
     }
 }

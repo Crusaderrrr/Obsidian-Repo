@@ -24,24 +24,24 @@
   "unresolvedLinks": false,
   "recentFilesStore": [
     {
-      "filepath": "01 - Areas/00 - Personal/Main.md",
-      "timestamp": 1796823885760
-    },
-    {
-      "filepath": "01 - Areas/00 - Personal/01 - Weekly Notes/W50-2026.md",
-      "timestamp": 1796823880546
-    },
-    {
-      "filepath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
-      "timestamp": 1796823864490
-    },
-    {
-      "filepath": "01 - Areas/01 - Programming/Programming Content/My Roadmap.md",
-      "timestamp": 1796822726140
+      "filepath": "Load Balancing.md",
+      "timestamp": 1796906626847
     },
     {
       "filepath": "00 - Map of Content/00 - Programming MoC.md",
-      "timestamp": 1796822714836
+      "timestamp": 1796906618319
+    },
+    {
+      "filepath": "01 - Areas/01 - Programming/Programming Content/Scaling.md",
+      "timestamp": 1796906181392
+    },
+    {
+      "filepath": "01 - Areas/01 - Programming/Programming Content/Basics for Architecture.md",
+      "timestamp": 1796905715739
+    },
+    {
+      "filepath": "01 - Areas/01 - Programming/Languages/GraphQL.md",
+      "timestamp": 1796905623788
     }
   ],
   "bookmarkedFileStore": [],

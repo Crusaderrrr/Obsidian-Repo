@@ -34,6 +34,11 @@ banner: 04 - Attachments/florian-olivo-4hbJ-eymZ1o-unsplash.jpg
 - [[XML vs HTML vs XHTML]]
 - [[VPS]]
 
+# Architecture
+- [[Basics for Architecture]]
+- [[Scaling]]
+- [[Load Balancing]]
+
 # AI
 - [[Mastering Claude Code]]
 - [[General Workflow]]
