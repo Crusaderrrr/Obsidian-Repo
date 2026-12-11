@@ -10,6 +10,7 @@ banner_y: "54"
 banner: 04 - Attachments/florian-olivo-4hbJ-eymZ1o-unsplash.jpg
 ---
 - [[My Roadmap]]
+- [[План роста разработчика H1 2027|Growth plan]]
 # General 
 - Algorithm visualizer: [here](https://visualgo.net/) 
 - [[Что такое компилятор]]

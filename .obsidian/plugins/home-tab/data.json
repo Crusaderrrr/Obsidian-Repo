@@ -24,24 +24,24 @@
   "unresolvedLinks": false,
   "recentFilesStore": [
     {
-      "filepath": "Cherry-pick.md",
-      "timestamp": 1796919469311
+      "filepath": "01 - Areas/00 - Personal/Main.md",
+      "timestamp": 1796995204249
     },
     {
-      "filepath": "01 - Areas/01 - Programming/Git/00 - Git MoC.md",
-      "timestamp": 1796919459656
+      "filepath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
+      "timestamp": 1796995188373
     },
     {
       "filepath": "00 - Map of Content/00 - Programming MoC.md",
-      "timestamp": 1796919453642
+      "timestamp": 1796995164434
     },
     {
-      "filepath": "01 - Areas/01 - Programming/Programming Content/Load Balancing.md",
-      "timestamp": 1796918906440
+      "filepath": "01 - Areas/01 - Programming/Languages/Java/Java Content/Spring Transactions.md",
+      "timestamp": 1796994611049
     },
     {
-      "filepath": "01 - Areas/00 - Personal/Main.md",
-      "timestamp": 1796918902906
+      "filepath": "01 - Areas/01 - Programming/Languages/Java/Java Content/@Transactional.md",
+      "timestamp": 1796993857865
     }
   ],
   "bookmarkedFileStore": [],
