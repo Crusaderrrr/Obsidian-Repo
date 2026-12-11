@@ -13,16 +13,27 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
+                "file": "01 - Areas/00 - Personal/Main.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "W49-2026"
+              "title": "Main"
+            }
+          },
+          {
+            "id": "022396ddc114650a",
+            "type": "leaf",
+            "state": {
+              "type": "task-board-view",
+              "state": {},
+              "icon": "brick-wall",
+              "title": "Task Board"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -106,7 +117,7 @@
         }
       },
       {
-        "id": "a44ba0950d583536",
+        "id": "2a7707b8c17f3d32",
         "type": "leaf",
         "state": {
           "type": "file-explorer",
@@ -121,7 +132,7 @@
         }
       },
       {
-        "id": "2a7707b8c17f3d32",
+        "id": "24d19b8afba3fa75",
         "type": "leaf",
         "state": {
           "type": "mk-path-view",
@@ -215,10 +226,10 @@
       "task-board:Open task board": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "022396ddc114650a",
   "lastOpenFiles": [
-    "01 - Areas/00 - Personal/Main.md",
     "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
+    "01 - Areas/00 - Personal/Main.md",
     "01 - Areas/01 - Programming/AI/Useful AI related sources.md",
     "04 - Attachments/Image.md",
     "03 - Telegram/Telegram BOT.md",
