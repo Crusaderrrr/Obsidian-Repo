@@ -46,6 +46,7 @@ banner: 04 - Attachments/florian-olivo-4hbJ-eymZ1o-unsplash.jpg
 - [[Agents]]
 - [[LSP]]
 - [[Useful AI related sources]]
+- [[Tool calling]]
 
 # Linux 
 - [[Linux MoC]]
