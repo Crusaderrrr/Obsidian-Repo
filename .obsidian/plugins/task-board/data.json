@@ -28,7 +28,7 @@
           },
           {
             "id": 1703918057,
-            "index": 3,
+            "index": 2,
             "colType": "taskStatus",
             "active": true,
             "collapsed": false,
@@ -41,17 +41,22 @@
             "taskStatus": "/"
           },
           {
-            "id": 3057340303,
-            "colType": "completed",
+            "id": 3314336857,
+            "index": 3,
+            "colType": "taskStatus",
             "active": true,
             "collapsed": false,
-            "limit": 20,
             "name": "Completed",
-            "index": 4
+            "datedBasedColumn": {
+              "dateType": "due",
+              "from": "",
+              "to": ""
+            },
+            "taskStatus": "x"
           },
           {
             "id": 3419305986,
-            "index": 5,
+            "index": 4,
             "colType": "taskStatus",
             "active": true,
             "collapsed": false,
@@ -61,7 +66,11 @@
               "from": "",
               "to": ""
             },
-            "taskStatus": "-"
+            "taskStatus": "-",
+            "filters": {
+              "rootCondition": "any",
+              "filterGroups": []
+            }
           }
         ],
         "filters": [],
@@ -73,8 +82,8 @@
         "showFilteredTags": true,
         "hideEmptyColumns": false,
         "taskCount": {
-          "pending": 14,
-          "completed": 2
+          "pending": 12,
+          "completed": 12
         }
       }
     ],
@@ -335,7 +344,7 @@
       ],
       "hiddenTaskProperties": [],
       "autoAddUniqueID": false,
-      "uniqueIdCounter": 1,
+      "uniqueIdCounter": 2,
       "experimentalFeatures": false,
       "safeGuardFeature": true,
       "lastViewHistory": {

@@ -67,7 +67,7 @@
 
 ### Транзакции и изоляция
 - [x] Понимаю, что такое ACID — [[ACID]]
-- [x] Знаю базовые уровни изоляции транзакций — [[How transactions work]]
+- [x] Знаю базовые уровни изоляции транзакций — [[How money transactions work]]
 - [x] Понимаю, что такое dirty read, non‑repeatable read, phantom read
 - [ ] Optimistic vs pessimistic locking, `SELECT ... FOR UPDATE` — [[Optimistic and Pessimistic locking]]
 - [ ] Очередь задач на Postgres: `FOR UPDATE SKIP LOCKED` ([[GHA plan]] stage 7)
@@ -170,7 +170,7 @@
 ---
 
 ## CI/CD & Deploy
-- [ ] GitHub Actions: workflow, jobs, cache для Maven/Gradle — [[GitHub Actions]]
+- [x] GitHub Actions: workflow, jobs, cache для Maven/Gradle — [[GitHub Actions]]
 - [ ] Запуск Testcontainers-тестов в CI
 - [ ] Сборка и пуш Docker-образа из CI
 - [ ] Деплой на VPS: SSH-ключи, systemd или compose, reverse proxy (Caddy/Nginx) + HTTPS — [[SSH Protocol]], [[Linux Commands]]

@@ -10,6 +10,7 @@ banner_y: "54"
 banner: 04 - Attachments/florian-olivo-4hbJ-eymZ1o-unsplash.jpg
 ---
 - [[My Roadmap]]
+- [[План роста разработчика H1 2027|Growth plan]]
 # General 
 - Algorithm visualizer: [here](https://visualgo.net/) 
 - [[Что такое компилятор]]
@@ -22,7 +23,7 @@ banner: 04 - Attachments/florian-olivo-4hbJ-eymZ1o-unsplash.jpg
 - [[Память]]
 - [[Magic numbers]]
 - [[Deployment]]
-- [[How transactions work]]
+- [[How money transactions work]]
 - [[Real Workflow]]
 - [[Optimistic and Pessimistic locking]]
 - [[SOAP]]
@@ -32,6 +33,12 @@ banner: 04 - Attachments/florian-olivo-4hbJ-eymZ1o-unsplash.jpg
 - [[Composition over inheritance principle]]
 - [[grep]]
 - [[XML vs HTML vs XHTML]]
+- [[VPS]]
+
+# Architecture
+- [[Basics for Architecture]]
+- [[Scaling]]
+- [[Load Balancing]]
 
 # AI
 - [[Mastering Claude Code]]
