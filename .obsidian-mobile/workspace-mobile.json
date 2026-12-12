@@ -13,13 +13,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00 - Map of Content/00 - Programming MoC.md",
+                "file": "01 - Areas/01 - Programming/Internet/Web/Browser Architecture.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "00 - Programming MoC"
+              "title": "Browser Architecture"
             }
           }
         ]
@@ -217,9 +217,11 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "01 - Areas/01 - Programming/Internet/What happens on entering URL.md",
+    "00 - Map of Content/00 - Programming MoC.md",
+    "01 - Areas/01 - Programming/AI/Tool calling.md",
     "01 - Areas/00 - Personal/Main.md",
     "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
-    "00 - Map of Content/00 - Programming MoC.md",
     "01 - Areas/01 - Programming/Languages/Java/Java Content/Spring Transactions.md",
     "04 - Attachments/Pasted image 20261210163037.png",
     "01 - Areas/01 - Programming/Programming Content/How money transactions work.md",
@@ -244,8 +246,6 @@
     "01 - Areas/00 - Personal/01 - Weekly Notes/W48-2026.md",
     "01 - Areas/00 - Personal/Content/Hollow Knight Platinum plan.md",
     "05 - Templates/Weekly Note Template.md",
-    "05 - Templates/Daily Note Template.md",
-    "01 - Areas/00 - Personal/00 - Daily Notes/18.11.2026.md",
     "04 - Attachments/Pasted image 20261104125218.png",
     "04 - Attachments/Pasted image 20261104140256.png",
     "04 - Attachments/Pasted image 20261104133247.png",
