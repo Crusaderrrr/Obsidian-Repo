@@ -1,10 +1,10 @@
 {
     "VaultName": "Main Vault",
-    "Modified_at": "2026-12-14T18:03:19",
+    "Modified_at": "2026-12-14T19:05:45",
     "Pending": {
         "01 - Areas/00 - Personal/00 - Daily Notes/14.12.2026.md": [
             {
-                "id": "48155359",
+                "id": "2339460812",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task stdio - find out what the fuck is that 🔺",
@@ -32,7 +32,7 @@
                 "reminder": ""
             },
             {
-                "id": "334036266",
+                "id": "961130625",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Grips to fix somehow 🔺",
@@ -60,7 +60,7 @@
                 "reminder": ""
             },
             {
-                "id": "2603992443",
+                "id": "2365078766",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Biceps curl (machine) add mapping for Hevy export",
@@ -82,6 +82,34 @@
                     "startCharIndex": 0,
                     "endLine": 11,
                     "endCharIndex": 61
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "232383653",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task Сделать план по бизнесу для Ханны 🔺",
+                "body": [],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 1,
+                "dependsOn": [],
+                "filePath": "01 - Areas/00 - Personal/00 - Daily Notes/14.12.2026.md",
+                "taskLocation": {
+                    "startLine": 12,
+                    "startCharIndex": 0,
+                    "endLine": 12,
+                    "endCharIndex": 48
                 },
                 "completion": "",
                 "cancelledDate": "",
