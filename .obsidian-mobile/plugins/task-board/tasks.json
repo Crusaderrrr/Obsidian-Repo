@@ -1,15 +1,703 @@
 {
     "VaultName": "Main Vault",
-    "Modified_at": "2026-12-11T16:03:04",
+    "Modified_at": "2026-12-14T17:45:04",
     "Pending": {
-        "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md": [
+        "01 - Areas/00 - Personal/00 - Daily Notes/14.12.2026.md": [
             {
-                "id": "2752072049",
+                "id": "2300938388",
                 "legacyId": "",
                 "status": " ",
-                "title": "- [ ] #task Основы: как агент работает с инструментами",
+                "title": "- [ ] #task stdio - find out what the fuck is that 🔺",
+                "body": [],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 1,
+                "dependsOn": [],
+                "filePath": "01 - Areas/00 - Personal/00 - Daily Notes/14.12.2026.md",
+                "taskLocation": {
+                    "startLine": 9,
+                    "startCharIndex": 0,
+                    "endLine": 9,
+                    "endCharIndex": 53
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "1561053439",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task Grips to fix somehow 🔺",
+                "body": [],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 1,
+                "dependsOn": [],
+                "filePath": "01 - Areas/00 - Personal/00 - Daily Notes/14.12.2026.md",
+                "taskLocation": {
+                    "startLine": 10,
+                    "startCharIndex": 0,
+                    "endLine": 10,
+                    "endCharIndex": 35
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            }
+        ],
+        "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md": [
+            {
+                "id": "4279187787",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task Подготовка",
                 "body": [
-                    "\t- [ ] #task Понять, как работает tool calling «под капотом»: модель не выполняет инструменты сама, а возвращает запрос на вызов, и его выполняет клиент",
+                    "\t- [ ] #task AWS Budgets + алерт на почту в личном аккаунте **до** первой практики",
+                    "\t- [ ] #task Нарисовать схему инфраструктуры рабочего проекта как я её понимаю сейчас (потом сравнить с итоговой)"
+                ],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
+                "taskLocation": {
+                    "startLine": 21,
+                    "startCharIndex": 0,
+                    "endLine": 23,
+                    "endCharIndex": 113
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "4089230664",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task IAM — повторение (быстро)",
+                "body": [
+                    "\t- [ ] #task Роли vs пользователи, trust policy",
+                    "\t- [ ] #task Task role vs execution role в ECS",
+                    "\t- [ ] #task Роль CodeBuild и типичные ошибки AccessDenied"
+                ],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
+                "taskLocation": {
+                    "startLine": 24,
+                    "startCharIndex": 0,
+                    "endLine": 27,
+                    "endCharIndex": 58
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "3500652223",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task VPC — как это устроено именно в AWS (быстро)",
+                "body": [
+                    "\t- [ ] #task Public / private subnets, route tables",
+                    "\t- [ ] #task Internet Gateway vs NAT Gateway",
+                    "\t- [ ] #task Security Groups vs NACL",
+                    "\t- [ ] #task VPC Endpoints (доступ к S3, ECR, Secrets без интернета)"
+                ],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
+                "taskLocation": {
+                    "startLine": 28,
+                    "startCharIndex": 0,
+                    "endLine": 32,
+                    "endCharIndex": 68
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "1967091762",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task Elastic Load Balancing",
+                "body": [
+                    "\t- [ ] #task ALB vs NLB — когда что",
+                    "\t- [ ] #task Listeners, rules, target groups",
+                    "\t- [ ] #task Health checks",
+                    "\t- [ ] #task HTTPS + сертификаты из ACM",
+                    "\t- [ ] #task Связка ALB + ECS Fargate"
+                ],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
+                "taskLocation": {
+                    "startLine": 33,
+                    "startCharIndex": 0,
+                    "endLine": 38,
+                    "endCharIndex": 37
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "3202337240",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task ECS / Fargate / ECR",
+                "body": [
+                    "\t- [ ] #task Cluster, service, task definition, task",
+                    "\t- [ ] #task Fargate vs EC2 launch type",
+                    "\t- [ ] #task Деплой новой версии (rolling, blue/green)",
+                    "\t- [ ] #task Autoscaling сервисов",
+                    "\t- [ ] #task ECR: репозитории, теги образов, lifecycle policies",
+                    "\t- [ ] #task Push образа из пайплайна в ECR"
+                ],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
+                "taskLocation": {
+                    "startLine": 39,
+                    "startCharIndex": 0,
+                    "endLine": 45,
+                    "endCharIndex": 43
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "2792928190",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task CodeBuild",
+                "body": [
+                    "\t- [ ] #task Структура buildspec.yml (phases, env, artifacts, cache, reports)",
+                    "\t- [ ] #task Build environment: образ, compute type, VPC",
+                    "\t- [ ] #task Переменные окружения и секреты из Parameter Store / Secrets Manager",
+                    "\t- [ ] #task Кэширование зависимостей (Maven, npm)",
+                    "\t- [ ] #task Логи сборки и отладка падений",
+                    "\t- [ ] #task Разобрать построчно buildspec.yml рабочего проекта"
+                ],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
+                "taskLocation": {
+                    "startLine": 46,
+                    "startCharIndex": 0,
+                    "endLine": 52,
+                    "endCharIndex": 63
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "237845557",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task CodePipeline",
+                "body": [
+                    "\t- [ ] #task Stages, actions, artifacts",
+                    "\t- [ ] #task Source → Build → Deploy на примере ECS",
+                    "\t- [ ] #task Manual approval",
+                    "\t- [ ] #task Триггеры и pipeline V1 vs V2",
+                    "\t- [ ] #task Разобрать `aws codepipeline get-pipeline` рабочего пайплайна"
+                ],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
+                "taskLocation": {
+                    "startLine": 53,
+                    "startCharIndex": 0,
+                    "endLine": 58,
+                    "endCharIndex": 73
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "2325951301",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task RDS и Aurora",
+                "body": [
+                    "\t- [ ] #task RDS vs Aurora — архитектура хранилища",
+                    "\t- [ ] #task Endpoints: writer, reader, custom",
+                    "\t- [ ] #task Read replicas и failover",
+                    "\t- [ ] #task Multi-AZ",
+                    "\t- [ ] #task Parameter groups (cluster vs instance)",
+                    "\t- [ ] #task Бэкапы, снапшоты, point-in-time recovery",
+                    "\t- [ ] #task Aurora Serverless v2",
+                    "\t- [ ] #task Подключение из ECS / CodeBuild (сеть + секреты)"
+                ],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
+                "taskLocation": {
+                    "startLine": 59,
+                    "startCharIndex": 0,
+                    "endLine": 67,
+                    "endCharIndex": 60
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "2875768065",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task Secrets Manager и SSM Parameter Store",
+                "body": [
+                    "\t- [ ] #task Разница и когда что использовать",
+                    "\t- [ ] #task Ротация паролей RDS / Aurora",
+                    "\t- [ ] #task Чтение секретов из Spring Boot и из ECS task definition",
+                    "\t- [ ] #task KMS — базово, зачем нужен"
+                ],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
+                "taskLocation": {
+                    "startLine": 68,
+                    "startCharIndex": 0,
+                    "endLine": 72,
+                    "endCharIndex": 38
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "2796490277",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task SQS",
+                "body": [
+                    "\t- [ ] #task Standard vs FIFO",
+                    "\t- [ ] #task Visibility timeout, retention, long polling",
+                    "\t- [ ] #task Dead-letter queue",
+                    "\t- [ ] #task Использование из Spring (Spring Cloud AWS, @SqsListener)"
+                ],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
+                "taskLocation": {
+                    "startLine": 73,
+                    "startCharIndex": 0,
+                    "endLine": 77,
+                    "endCharIndex": 69
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "2960114283",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task SNS",
+                "body": [
+                    "\t- [ ] #task Topics и подписки",
+                    "\t- [ ] #task Fan-out паттерн SNS → несколько SQS",
+                    "\t- [ ] #task Message filtering"
+                ],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
+                "taskLocation": {
+                    "startLine": 78,
+                    "startCharIndex": 0,
+                    "endLine": 81,
+                    "endCharIndex": 30
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "2999883272",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task EventBridge",
+                "body": [
+                    "\t- [ ] #task Event bus и правила",
+                    "\t- [ ] #task Scheduler (cron-задачи)",
+                    "\t- [ ] #task Когда EventBridge, а когда SNS / SQS"
+                ],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
+                "taskLocation": {
+                    "startLine": 82,
+                    "startCharIndex": 0,
+                    "endLine": 85,
+                    "endCharIndex": 49
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "532605178",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task Lambda",
+                "body": [
+                    "\t- [ ] #task Модель выполнения, cold start, SnapStart для Java",
+                    "\t- [ ] #task Триггеры: API Gateway, SQS, S3, EventBridge",
+                    "\t- [ ] #task Лимиты, таймауты, concurrency",
+                    "\t- [ ] #task Переменные окружения, layers"
+                ],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
+                "taskLocation": {
+                    "startLine": 86,
+                    "startCharIndex": 0,
+                    "endLine": 90,
+                    "endCharIndex": 41
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "871362608",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task API Gateway",
+                "body": [
+                    "\t- [ ] #task REST API vs HTTP API",
+                    "\t- [ ] #task Интеграция с Lambda и с бэкендом за ALB",
+                    "\t- [ ] #task Авторизация (IAM, Cognito, Lambda authorizer)",
+                    "\t- [ ] #task Throttling и stages"
+                ],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
+                "taskLocation": {
+                    "startLine": 91,
+                    "startCharIndex": 0,
+                    "endLine": 95,
+                    "endCharIndex": 32
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "1246837148",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task DynamoDB",
+                "body": [
+                    "\t- [ ] #task Partition key, sort key",
+                    "\t- [ ] #task GSI и LSI",
+                    "\t- [ ] #task Query vs Scan",
+                    "\t- [ ] #task On-demand vs provisioned capacity",
+                    "\t- [ ] #task Моделирование данных под запросы",
+                    "\t- [ ] #task TTL и Streams"
+                ],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
+                "taskLocation": {
+                    "startLine": 96,
+                    "startCharIndex": 0,
+                    "endLine": 102,
+                    "endCharIndex": 26
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "2192414911",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task ElastiCache",
+                "body": [
+                    "\t- [ ] #task Redis / Valkey vs Memcached",
+                    "\t- [ ] #task Паттерны кэширования (cache-aside, write-through)",
+                    "\t- [ ] #task Сессии и Spring Cache"
+                ],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
+                "taskLocation": {
+                    "startLine": 103,
+                    "startCharIndex": 0,
+                    "endLine": 106,
+                    "endCharIndex": 34
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "2973152314",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task S3 + CloudFront",
+                "body": [
+                    "\t- [ ] #task Хостинг React SPA на S3 + CloudFront",
+                    "\t- [ ] #task Origin Access Control",
+                    "\t- [ ] #task Кэширование, TTL, инвалидация",
+                    "\t- [ ] #task Presigned URLs"
+                ],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
+                "taskLocation": {
+                    "startLine": 107,
+                    "startCharIndex": 0,
+                    "endLine": 111,
+                    "endCharIndex": 27
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "3225362069",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task CloudWatch (практика)",
+                "body": [
+                    "\t- [ ] #task Logs, Log Insights запросы",
+                    "\t- [ ] #task Метрики и алармы",
+                    "\t- [ ] #task Дашборды"
+                ],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
+                "taskLocation": {
+                    "startLine": 112,
+                    "startCharIndex": 0,
+                    "endLine": 115,
+                    "endCharIndex": 21
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "2367162506",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task Cognito (обзорно)",
+                "body": [
+                    "\t- [ ] #task User pools vs identity pools",
+                    "\t- [ ] #task JWT и интеграция с API Gateway / Spring Security"
+                ],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
+                "taskLocation": {
+                    "startLine": 116,
+                    "startCharIndex": 0,
+                    "endLine": 118,
+                    "endCharIndex": 61
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "3248219558",
+                "legacyId": "",
+                "status": "/",
+                "title": "- [/] #task Основы: как агент работает с инструментами",
+                "body": [
+                    "\t- [x] #task Понять, как работает tool calling «под капотом»: модель не выполняет инструменты сама, а возвращает запрос на вызов, и его выполняет клиент",
                     "\t- [ ] #task Понять устройство MCP: tools / resources / prompts, транспорты stdio vs Streamable HTTP, клиент ↔ сервер"
                 ],
                 "time": "",
@@ -25,9 +713,9 @@
                 "dependsOn": [],
                 "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
                 "taskLocation": {
-                    "startLine": 51,
+                    "startLine": 130,
                     "startCharIndex": 0,
-                    "endLine": 53,
+                    "endLine": 132,
                     "endCharIndex": 117
                 },
                 "completion": "",
@@ -35,14 +723,14 @@
                 "reminder": ""
             },
             {
-                "id": "1836575285",
+                "id": "1092093905",
                 "legacyId": "",
-                "status": " ",
-                "title": "- [ ] #task Claude Code: настройка под TTP",
+                "status": "/",
+                "title": "- [/] #task Claude Code: настройка под TTP",
                 "body": [
                     "\t- [ ] #task Навести порядок в TTP: `CLAUDE.md` (+ `AGENTS.md` для совместимости с Codex и другими агентами), архитектурные правила, команды сборки/тестов",
-                    "\t- [ ] #task Написать **2–3 своих скилла**: например, «ревью кода по моим правилам слоёв», «новая Flyway-миграция», «новый REST-эндпоинт end-to-end»",
-                    "\t- [ ] #task Один **hook**: прогон линтера/тестов после правки файлов",
+                    "\t- [x] #task Написать **2–3 своих скилла**: например, «ревью кода по моим правилам слоёв», «новая Flyway-миграция», «новый REST-эндпоинт end-to-end» ✅ 2026-12-14",
+                    "\t- [x] #task Один **hook**: прогон линтера/тестов после правки файлов ✅ 2026-12-14",
                     "\t- [ ] #task Попробовать **subagent** для изолированной задачи (например, исследование кода или ревью)",
                     "\t- [ ] #task Сделать одну и ту же задачу в Claude Code и в Codex → заметка «чем отличаются и что общего»"
                 ],
@@ -59,9 +747,9 @@
                 "dependsOn": [],
                 "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
                 "taskLocation": {
-                    "startLine": 54,
+                    "startLine": 133,
                     "startCharIndex": 0,
-                    "endLine": 59,
+                    "endLine": 138,
                     "endCharIndex": 104
                 },
                 "completion": "",
@@ -69,7 +757,7 @@
                 "reminder": ""
             },
             {
-                "id": "2283026546",
+                "id": "3474188641",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Первый MCP-сервер",
@@ -90,9 +778,9 @@
                 "dependsOn": [],
                 "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
                 "taskLocation": {
-                    "startLine": 60,
+                    "startLine": 139,
                     "startCharIndex": 0,
-                    "endLine": 62,
+                    "endLine": 141,
                     "endCharIndex": 74
                 },
                 "completion": "",
@@ -100,7 +788,7 @@
                 "reminder": ""
             },
             {
-                "id": "3711394167",
+                "id": "2417590074",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Docker: TTP в контейнерах",
@@ -121,9 +809,9 @@
                 "dependsOn": [],
                 "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
                 "taskLocation": {
-                    "startLine": 69,
+                    "startLine": 148,
                     "startCharIndex": 0,
-                    "endLine": 71,
+                    "endLine": 150,
                     "endCharIndex": 78
                 },
                 "completion": "",
@@ -131,7 +819,7 @@
                 "reminder": ""
             },
             {
-                "id": "1880824447",
+                "id": "363223442",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Linux и сеть",
@@ -152,9 +840,9 @@
                 "dependsOn": [],
                 "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
                 "taskLocation": {
-                    "startLine": 72,
+                    "startLine": 151,
                     "startCharIndex": 0,
-                    "endLine": 74,
+                    "endLine": 153,
                     "endCharIndex": 82
                 },
                 "completion": "",
@@ -162,7 +850,7 @@
                 "reminder": ""
             },
             {
-                "id": "1207157230",
+                "id": "3020925570",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task CI/CD и первый деплой",
@@ -184,9 +872,9 @@
                 "dependsOn": [],
                 "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
                 "taskLocation": {
-                    "startLine": 75,
+                    "startLine": 154,
                     "startCharIndex": 0,
-                    "endLine": 78,
+                    "endLine": 157,
                     "endCharIndex": 139
                 },
                 "completion": "",
@@ -194,7 +882,7 @@
                 "reminder": ""
             },
             {
-                "id": "80122607",
+                "id": "2872176780",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task AWS: деньги и доступы",
@@ -215,9 +903,9 @@
                 "dependsOn": [],
                 "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
                 "taskLocation": {
-                    "startLine": 85,
+                    "startLine": 164,
                     "startCharIndex": 0,
-                    "endLine": 87,
+                    "endLine": 166,
                     "endCharIndex": 72
                 },
                 "completion": "",
@@ -225,7 +913,7 @@
                 "reminder": ""
             },
             {
-                "id": "829610510",
+                "id": "3864873602",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task AWS: сеть и данные",
@@ -246,9 +934,9 @@
                 "dependsOn": [],
                 "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
                 "taskLocation": {
-                    "startLine": 88,
+                    "startLine": 167,
                     "startCharIndex": 0,
-                    "endLine": 90,
+                    "endLine": 169,
                     "endCharIndex": 51
                 },
                 "completion": "",
@@ -256,7 +944,7 @@
                 "reminder": ""
             },
             {
-                "id": "3162942703",
+                "id": "105188420",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task AWS: запуск приложения",
@@ -279,9 +967,9 @@
                 "dependsOn": [],
                 "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
                 "taskLocation": {
-                    "startLine": 91,
+                    "startLine": 170,
                     "startCharIndex": 0,
-                    "endLine": 95,
+                    "endLine": 174,
                     "endCharIndex": 39
                 },
                 "completion": "",
@@ -289,7 +977,7 @@
                 "reminder": ""
             },
             {
-                "id": "214892822",
+                "id": "230590738",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Terraform: вся инфраструктура кодом",
@@ -310,9 +998,9 @@
                 "dependsOn": [],
                 "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
                 "taskLocation": {
-                    "startLine": 96,
+                    "startLine": 175,
                     "startCharIndex": 0,
-                    "endLine": 98,
+                    "endLine": 177,
                     "endCharIndex": 92
                 },
                 "completion": "",
@@ -320,7 +1008,7 @@
                 "reminder": ""
             },
             {
-                "id": "2425856157",
+                "id": "4084996770",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Astro-шаблон для малого бизнеса",
@@ -342,9 +1030,9 @@
                 "dependsOn": [],
                 "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
                 "taskLocation": {
-                    "startLine": 106,
+                    "startLine": 185,
                     "startCharIndex": 0,
-                    "endLine": 109,
+                    "endLine": 188,
                     "endCharIndex": 86
                 },
                 "completion": "",
@@ -352,7 +1040,7 @@
                 "reminder": ""
             },
             {
-                "id": "1012465060",
+                "id": "2483547874",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Качество сайта",
@@ -374,9 +1062,9 @@
                 "dependsOn": [],
                 "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
                 "taskLocation": {
-                    "startLine": 110,
+                    "startLine": 189,
                     "startCharIndex": 0,
-                    "endLine": 113,
+                    "endLine": 192,
                     "endCharIndex": 64
                 },
                 "completion": "",
@@ -384,7 +1072,7 @@
                 "reminder": ""
             },
             {
-                "id": "3896310964",
+                "id": "461069947",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Дизайн",
@@ -405,9 +1093,9 @@
                 "dependsOn": [],
                 "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
                 "taskLocation": {
-                    "startLine": 114,
+                    "startLine": 193,
                     "startCharIndex": 0,
-                    "endLine": 116,
+                    "endLine": 195,
                     "endCharIndex": 154
                 },
                 "completion": "",
@@ -415,7 +1103,7 @@
                 "reminder": ""
             },
             {
-                "id": "1745028565",
+                "id": "2616306052",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Фриланс-упаковка",
@@ -437,9 +1125,9 @@
                 "dependsOn": [],
                 "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
                 "taskLocation": {
-                    "startLine": 117,
+                    "startLine": 196,
                     "startCharIndex": 0,
-                    "endLine": 120,
+                    "endLine": 199,
                     "endCharIndex": 65
                 },
                 "completion": "",
@@ -447,7 +1135,7 @@
                 "reminder": ""
             },
             {
-                "id": "1450209376",
+                "id": "4085119425",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task LLM на своём стеке",
@@ -468,9 +1156,9 @@
                 "dependsOn": [],
                 "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
                 "taskLocation": {
-                    "startLine": 127,
+                    "startLine": 206,
                     "startCharIndex": 0,
-                    "endLine": 129,
+                    "endLine": 208,
                     "endCharIndex": 73
                 },
                 "completion": "",
@@ -478,7 +1166,7 @@
                 "reminder": ""
             },
             {
-                "id": "458850990",
+                "id": "2665448388",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task AI-фича в TTP",
@@ -500,9 +1188,9 @@
                 "dependsOn": [],
                 "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
                 "taskLocation": {
-                    "startLine": 130,
+                    "startLine": 209,
                     "startCharIndex": 0,
-                    "endLine": 133,
+                    "endLine": 212,
                     "endCharIndex": 85
                 },
                 "completion": "",
@@ -510,7 +1198,7 @@
                 "reminder": ""
             },
             {
-                "id": "1069906528",
+                "id": "3680411304",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task MCP-сервер на Java для TTP",
@@ -531,9 +1219,9 @@
                 "dependsOn": [],
                 "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
                 "taskLocation": {
-                    "startLine": 134,
+                    "startLine": 213,
                     "startCharIndex": 0,
-                    "endLine": 136,
+                    "endLine": 215,
                     "endCharIndex": 61
                 },
                 "completion": "",
@@ -541,7 +1229,7 @@
                 "reminder": ""
             },
             {
-                "id": "2850598803",
+                "id": "3031201211",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Production-качество TTP",
@@ -562,9 +1250,9 @@
                 "dependsOn": [],
                 "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
                 "taskLocation": {
-                    "startLine": 141,
+                    "startLine": 220,
                     "startCharIndex": 0,
-                    "endLine": 143,
+                    "endLine": 222,
                     "endCharIndex": 111
                 },
                 "completion": "",
@@ -572,7 +1260,7 @@
                 "reminder": ""
             },
             {
-                "id": "2995364810",
+                "id": "1259672438",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Архитектура и system design",
@@ -593,9 +1281,9 @@
                 "dependsOn": [],
                 "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
                 "taskLocation": {
-                    "startLine": 144,
+                    "startLine": 223,
                     "startCharIndex": 0,
-                    "endLine": 146,
+                    "endLine": 225,
                     "endCharIndex": 124
                 },
                 "completion": "",
@@ -603,7 +1291,7 @@
                 "reminder": ""
             },
             {
-                "id": "955111447",
+                "id": "2777759582",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Запуск и итоги",
@@ -625,9 +1313,9 @@
                 "dependsOn": [],
                 "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
                 "taskLocation": {
-                    "startLine": 147,
+                    "startLine": 226,
                     "startCharIndex": 0,
-                    "endLine": 150,
+                    "endLine": 229,
                     "endCharIndex": 44
                 },
                 "completion": "",
@@ -635,7 +1323,7 @@
                 "reminder": ""
             },
             {
-                "id": "2289342864",
+                "id": "2653744546",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Сквозные навыки",
@@ -658,10 +1346,152 @@
                 "dependsOn": [],
                 "filePath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
                 "taskLocation": {
-                    "startLine": 157,
+                    "startLine": 236,
                     "startCharIndex": 0,
-                    "endLine": 161,
+                    "endLine": 240,
                     "endCharIndex": 102
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            }
+        ],
+        "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md": [
+            {
+                "id": "2653824908",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task додумать что сделать с history tab",
+                "body": [],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
+                "taskLocation": {
+                    "startLine": 2,
+                    "startCharIndex": 0,
+                    "endLine": 2,
+                    "endCharIndex": 46
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "3052883634",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task Посмотреть фичи других трекеров и имплементировать необходимые",
+                "body": [],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
+                "taskLocation": {
+                    "startLine": 6,
+                    "startCharIndex": 0,
+                    "endLine": 6,
+                    "endCharIndex": 75
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "939633512",
+                "legacyId": "",
+                "status": " ",
+                "title": "\t- [ ] #task review the Business start plan",
+                "body": [],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
+                "taskLocation": {
+                    "startLine": 26,
+                    "startCharIndex": 0,
+                    "endLine": 26,
+                    "endCharIndex": 43
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "270926838",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task чекнуть сайт с гайдом к Claude",
+                "body": [],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
+                "taskLocation": {
+                    "startLine": 31,
+                    "startCharIndex": 0,
+                    "endLine": 31,
+                    "endCharIndex": 43
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "318793036",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task чекнуть видос из [[Telegram BOT]]",
+                "body": [],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
+                "taskLocation": {
+                    "startLine": 33,
+                    "startCharIndex": 0,
+                    "endLine": 33,
+                    "endCharIndex": 45
                 },
                 "completion": "",
                 "cancelledDate": "",
@@ -4802,182 +5632,6 @@
                     "startCharIndex": 0,
                     "endLine": 2,
                     "endCharIndex": 37
-                },
-                "completion": "",
-                "cancelledDate": "",
-                "reminder": ""
-            }
-        ],
-        "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md": [
-            {
-                "id": "3212947725",
-                "legacyId": "",
-                "status": " ",
-                "title": "- [ ] #task додумать что сделать с history tab",
-                "body": [],
-                "time": "",
-                "createdDate": "",
-                "startDate": "",
-                "scheduledDate": "",
-                "due": "",
-                "tags": [
-                    "#task"
-                ],
-                "frontmatterTags": [],
-                "priority": 0,
-                "dependsOn": [],
-                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
-                "taskLocation": {
-                    "startLine": 2,
-                    "startCharIndex": 0,
-                    "endLine": 2,
-                    "endCharIndex": 46
-                },
-                "completion": "",
-                "cancelledDate": "",
-                "reminder": ""
-            },
-            {
-                "id": "272672334",
-                "legacyId": "",
-                "status": " ",
-                "title": "- [ ] #task Посмотреть фичи других трекеров и имплементировать необходимые",
-                "body": [],
-                "time": "",
-                "createdDate": "",
-                "startDate": "",
-                "scheduledDate": "",
-                "due": "",
-                "tags": [
-                    "#task"
-                ],
-                "frontmatterTags": [],
-                "priority": 0,
-                "dependsOn": [],
-                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
-                "taskLocation": {
-                    "startLine": 6,
-                    "startCharIndex": 0,
-                    "endLine": 6,
-                    "endCharIndex": 75
-                },
-                "completion": "",
-                "cancelledDate": "",
-                "reminder": ""
-            },
-            {
-                "id": "2628224118",
-                "legacyId": "",
-                "status": "/",
-                "title": "- [/] #task #landing Склепать лендинговый сайт 🔺 ⛔ 2",
-                "body": [
-                    "\t- [x] #task decide on the design of the site 🔼",
-                    "\t- [x] #task plan what services will I offer (site, automation, bots, possibly crms) ⏫ ✅ 2026-12-01"
-                ],
-                "time": "",
-                "createdDate": "",
-                "startDate": "",
-                "scheduledDate": "",
-                "due": "",
-                "tags": [
-                    "#task",
-                    "#landing"
-                ],
-                "frontmatterTags": [],
-                "priority": 1,
-                "dependsOn": [
-                    "2"
-                ],
-                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
-                "taskLocation": {
-                    "startLine": 18,
-                    "startCharIndex": 0,
-                    "endLine": 20,
-                    "endCharIndex": 99
-                },
-                "completion": "",
-                "cancelledDate": "",
-                "reminder": ""
-            },
-            {
-                "id": "2812002634",
-                "legacyId": "",
-                "status": " ",
-                "title": "\t- [ ] #task review the Business start plan",
-                "body": [],
-                "time": "",
-                "createdDate": "",
-                "startDate": "",
-                "scheduledDate": "",
-                "due": "",
-                "tags": [
-                    "#task"
-                ],
-                "frontmatterTags": [],
-                "priority": 0,
-                "dependsOn": [],
-                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
-                "taskLocation": {
-                    "startLine": 26,
-                    "startCharIndex": 0,
-                    "endLine": 26,
-                    "endCharIndex": 43
-                },
-                "completion": "",
-                "cancelledDate": "",
-                "reminder": ""
-            },
-            {
-                "id": "1214857143",
-                "legacyId": "",
-                "status": " ",
-                "title": "- [ ] #task чекнуть сайт с гайдом к Claude",
-                "body": [],
-                "time": "",
-                "createdDate": "",
-                "startDate": "",
-                "scheduledDate": "",
-                "due": "",
-                "tags": [
-                    "#task"
-                ],
-                "frontmatterTags": [],
-                "priority": 0,
-                "dependsOn": [],
-                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
-                "taskLocation": {
-                    "startLine": 31,
-                    "startCharIndex": 0,
-                    "endLine": 31,
-                    "endCharIndex": 43
-                },
-                "completion": "",
-                "cancelledDate": "",
-                "reminder": ""
-            },
-            {
-                "id": "760506544",
-                "legacyId": "",
-                "status": " ",
-                "title": "- [ ] #task чекнуть видос из [[Telegram BOT]]",
-                "body": [],
-                "time": "",
-                "createdDate": "",
-                "startDate": "",
-                "scheduledDate": "",
-                "due": "",
-                "tags": [
-                    "#task"
-                ],
-                "frontmatterTags": [],
-                "priority": 0,
-                "dependsOn": [],
-                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
-                "taskLocation": {
-                    "startLine": 33,
-                    "startCharIndex": 0,
-                    "endLine": 33,
-                    "endCharIndex": 45
                 },
                 "completion": "",
                 "cancelledDate": "",
@@ -10146,6 +10800,7 @@
         "02 - Books/library/1984.md": [],
         "02 - Books/library/Записки из подполья.md": [],
         "02 - Books/library/Clean Code Book.md": [],
+        "01 - Areas/01 - Programming/AI/Tool calling.md": [],
         "00 - Map of Content/00 - Programming MoC.md": []
     },
     "Completed": {
@@ -14948,7 +15603,7 @@
         ],
         "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md": [
             {
-                "id": "2859526936",
+                "id": "1572320270",
                 "legacyId": "",
                 "status": "x",
                 "title": "- [x] #task Сделать программы тренировок которые будут иметь темплейты тренировок и можно программу по умолчанию выбрать",
@@ -14976,7 +15631,7 @@
                 "reminder": ""
             },
             {
-                "id": "2879333420",
+                "id": "1000816392",
                 "legacyId": "",
                 "status": "x",
                 "title": "- [x] #task Когда добавляется упражнение с разными хватами в кг и реп записывается значение предыдущего раза, но оно останется неизменным если менять хват, но колонка предыдущего меняется, подумать норм ли так",
@@ -15004,7 +15659,7 @@
                 "reminder": ""
             },
             {
-                "id": "3079477944",
+                "id": "2744191733",
                 "legacyId": "",
                 "status": "x",
                 "title": "- [x] #task Дропдаун на … в упражнении и плашку таймера и сеты в самих упражнения (более прозрачные которые не готовы и тусклее) сделать стеклянным в гласс теме ✅ 2026-11-30",
@@ -15032,7 +15687,7 @@
                 "reminder": ""
             },
             {
-                "id": "2134603649",
+                "id": "1080461856",
                 "legacyId": "",
                 "status": "x",
                 "title": "- [x] #task если запустил тренировку без темплейта то по её окончанию можно будет применить темплейт на эту тренировку и упражнения которые соответствуют секциям будут в них помещены в порядке секций, если есть упражнение для которого нет секции оно будет добавлено в конец",
@@ -15060,7 +15715,7 @@
                 "reminder": ""
             },
             {
-                "id": "1777314317",
+                "id": "3959299638",
                 "legacyId": "",
                 "status": "x",
                 "title": "- [x] #task Чекнуть можно ли как-то сделать плавнее загрузку инфы упражнения которое не в кэше",
@@ -15088,7 +15743,7 @@
                 "reminder": ""
             },
             {
-                "id": "4228005659",
+                "id": "2093703042",
                 "legacyId": "",
                 "status": "-",
                 "title": "- [-] #task добавить скелетоны для всех станиц при загрузке, так красивее",
@@ -15116,7 +15771,7 @@
                 "reminder": ""
             },
             {
-                "id": "2477761557",
+                "id": "3038798725",
                 "legacyId": "",
                 "status": "x",
                 "title": "- [x] #task В календаре отображать темплейт который был использован для тренировки (либо какой-то отдельный индикатор либо что-то другое)",
@@ -15144,7 +15799,7 @@
                 "reminder": ""
             },
             {
-                "id": "3793798327",
+                "id": "3460185229",
                 "legacyId": "",
                 "status": "x",
                 "title": "- [x] #task Add the possibility to close some menus by swiping down from the top side of the menu ⏫",
@@ -15172,7 +15827,7 @@
                 "reminder": ""
             },
             {
-                "id": "868355255",
+                "id": "1268860266",
                 "legacyId": "",
                 "status": "x",
                 "title": "- [x] #task Remove scroll bars ⏫",
@@ -15200,7 +15855,7 @@
                 "reminder": ""
             },
             {
-                "id": "256027351",
+                "id": "108836080",
                 "legacyId": "",
                 "status": "x",
                 "title": "- [x] #task Migrate some components to glisse from [[Telegram Bot]] 🔺",
@@ -15228,7 +15883,7 @@
                 "reminder": ""
             },
             {
-                "id": "2080228278",
+                "id": "1605945481",
                 "legacyId": "",
                 "status": "x",
                 "title": "- [x] #task resolve bugs with the app: when many exercises buttons below become smaller; complete them button in the end of the workout - fix color; the animation on app startup is buggy 🔺",
@@ -15256,7 +15911,7 @@
                 "reminder": ""
             },
             {
-                "id": "3974649484",
+                "id": "670401180",
                 "legacyId": "",
                 "status": "x",
                 "title": "- [x] #task Add animation on exercise add in workout",
@@ -15284,7 +15939,41 @@
                 "reminder": ""
             },
             {
-                "id": "2600634705",
+                "id": "4108941581",
+                "legacyId": "",
+                "status": "x",
+                "title": "- [x] #task #landing Склепать лендинговый сайт 🔺 ⛔ 2",
+                "body": [
+                    "\t- [x] #task decide on the design of the site 🔼",
+                    "\t- [x] #task plan what services will I offer (site, automation, bots, possibly crms) ⏫ ✅ 2026-12-01"
+                ],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task",
+                    "#landing"
+                ],
+                "frontmatterTags": [],
+                "priority": 1,
+                "dependsOn": [
+                    "2"
+                ],
+                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
+                "taskLocation": {
+                    "startLine": 18,
+                    "startCharIndex": 0,
+                    "endLine": 20,
+                    "endCharIndex": 99
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "3770498075",
                 "legacyId": "",
                 "status": "x",
                 "title": "\t- [x] #task check the site plan that I will show to claude (remove design part from there since I will be designing, possibly some other parts too)",
@@ -15312,7 +16001,7 @@
                 "reminder": ""
             },
             {
-                "id": "1809653439",
+                "id": "4114703027",
                 "legacyId": "",
                 "status": "x",
                 "title": "\t- [x] #task check the site plan that I will show to claude (remove design part from there since I will be designing, possibly some other parts too) ✅ 2026-12-04",
@@ -15340,7 +16029,7 @@
                 "reminder": ""
             },
             {
-                "id": "2493695175",
+                "id": "3401470229",
                 "legacyId": "",
                 "status": "x",
                 "title": "\t- [x] #task Найти сервис где буду хостить ⏫",
@@ -15368,7 +16057,7 @@
                 "reminder": ""
             },
             {
-                "id": "2449489022",
+                "id": "1655907484",
                 "legacyId": "",
                 "status": "x",
                 "title": "\t- [x] #task Придумать имя и найти домен ⏫",
@@ -15396,7 +16085,7 @@
                 "reminder": ""
             },
             {
-                "id": "3735408472",
+                "id": "533283445",
                 "legacyId": "",
                 "status": "x",
                 "title": "- [x] #task посмотреть как можно удобнее организовать todo в обсидиан",
@@ -17135,7 +17824,8 @@
         "02 - Books/library/1984.md": [],
         "02 - Books/library/Записки из подполья.md": [],
         "02 - Books/library/Clean Code Book.md": [],
-        "00 - Map of Content/00 - Programming MoC.md": [],
-        "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md": []
+        "01 - Areas/01 - Programming/AI/Tool calling.md": [],
+        "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md": [],
+        "00 - Map of Content/00 - Programming MoC.md": []
     }
 }
