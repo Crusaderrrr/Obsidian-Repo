@@ -47,6 +47,7 @@ banner: 04 - Attachments/florian-olivo-4hbJ-eymZ1o-unsplash.jpg
 - [[LSP]]
 - [[Useful AI related sources]]
 - [[Tool calling]]
+- [[MCP]]
 
 # Linux 
 - [[Linux MoC]]

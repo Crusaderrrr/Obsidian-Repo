@@ -82,8 +82,8 @@
         "showFilteredTags": true,
         "hideEmptyColumns": false,
         "taskCount": {
-          "pending": 12,
-          "completed": 12
+          "pending": 2,
+          "completed": 0
         }
       }
     ],

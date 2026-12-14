@@ -24,20 +24,24 @@
   "unresolvedLinks": false,
   "recentFilesStore": [
     {
-      "filepath": "Tool calling.md",
-      "timestamp": 1797007087112
+      "filepath": "01 - Areas/01 - Programming/AI/MCP.md",
+      "timestamp": 1797266202959
     },
     {
-      "filepath": "00 - Map of Content/00 - Programming MoC.md",
-      "timestamp": 1797007074117
+      "filepath": "01 - Areas/00 - Personal/00 - Daily Notes/14.12.2026.md",
+      "timestamp": 1797266199075
     },
     {
       "filepath": "01 - Areas/00 - Personal/Main.md",
-      "timestamp": 1797007028127
+      "timestamp": 1797266198096
     },
     {
-      "filepath": "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
-      "timestamp": 1796999494409
+      "filepath": "00 - Map of Content/00 - Programming MoC.md",
+      "timestamp": 1797265597615
+    },
+    {
+      "filepath": "01 - Areas/01 - Programming/AI/Tool calling.md",
+      "timestamp": 1797265587478
     }
   ],
   "bookmarkedFileStore": [],
