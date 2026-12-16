@@ -1,13 +1,13 @@
 {
     "VaultName": "Main Vault",
-    "Modified_at": "2026-12-16T17:36:42",
+    "Modified_at": "2026-12-16T18:05:22",
     "Pending": {
         "01 - Areas/00 - Personal/00 - Daily Notes/16.12.2026.md": [
             {
-                "id": "1949527858",
+                "id": "3830194293",
                 "legacyId": "",
                 "status": " ",
-                "title": "- [ ] #task Add option to when a workout started from a template to load the exercises from the last workout with this template/predefined exercises/just empty sections. Add this to settings",
+                "title": "- [ ] #task Add option to when a workout started from a template to load the exercises from the last workout with this template/predefined exercises/just empty sections. Add this to settings 🔺",
                 "body": [],
                 "time": "",
                 "createdDate": "",
@@ -18,24 +18,24 @@
                     "#task"
                 ],
                 "frontmatterTags": [],
-                "priority": 0,
+                "priority": 1,
                 "dependsOn": [],
                 "filePath": "01 - Areas/00 - Personal/00 - Daily Notes/16.12.2026.md",
                 "taskLocation": {
                     "startLine": 9,
                     "startCharIndex": 0,
                     "endLine": 9,
-                    "endCharIndex": 190
+                    "endCharIndex": 193
                 },
                 "completion": "",
                 "cancelledDate": "",
                 "reminder": ""
             },
             {
-                "id": "3106421372",
+                "id": "3557106128",
                 "legacyId": "",
                 "status": " ",
-                "title": "- [ ] #task Allow added exercise’s editing",
+                "title": "- [ ] #task Allow added exercise’s editing 🔺",
                 "body": [],
                 "time": "",
                 "createdDate": "",
@@ -46,14 +46,70 @@
                     "#task"
                 ],
                 "frontmatterTags": [],
-                "priority": 0,
+                "priority": 1,
                 "dependsOn": [],
                 "filePath": "01 - Areas/00 - Personal/00 - Daily Notes/16.12.2026.md",
                 "taskLocation": {
                     "startLine": 10,
                     "startCharIndex": 0,
                     "endLine": 10,
-                    "endCharIndex": 42
+                    "endCharIndex": 45
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "1927297159",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task Notes left on exercises are not shown on next workout 🔺",
+                "body": [],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 1,
+                "dependsOn": [],
+                "filePath": "01 - Areas/00 - Personal/00 - Daily Notes/16.12.2026.md",
+                "taskLocation": {
+                    "startLine": 11,
+                    "startCharIndex": 0,
+                    "endLine": 11,
+                    "endCharIndex": 68
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "3764874835",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task In exercise’s progress tab on graphic to be able to open a workout like in history tab 🔺",
+                "body": [],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 1,
+                "dependsOn": [],
+                "filePath": "01 - Areas/00 - Personal/00 - Daily Notes/16.12.2026.md",
+                "taskLocation": {
+                    "startLine": 12,
+                    "startCharIndex": 0,
+                    "endLine": 12,
+                    "endCharIndex": 101
                 },
                 "completion": "",
                 "cancelledDate": "",
@@ -17940,7 +17996,6 @@
         "02 - Books/library/Clean Code Book.md": [],
         "01 - Areas/01 - Programming/AI/Tool calling.md": [],
         "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md": [],
-        "00 - Map of Content/00 - Programming MoC.md": [],
-        "01 - Areas/00 - Personal/00 - Daily Notes/16.12.2026.md": []
+        "00 - Map of Content/00 - Programming MoC.md": []
     }
 }
