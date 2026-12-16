@@ -1,10 +1,10 @@
 {
     "VaultName": "Main Vault",
-    "Modified_at": "2026-12-16T17:18:45",
+    "Modified_at": "2026-12-16T17:36:42",
     "Pending": {
         "01 - Areas/00 - Personal/00 - Daily Notes/16.12.2026.md": [
             {
-                "id": "1924289523",
+                "id": "1949527858",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Add option to when a workout started from a template to load the exercises from the last workout with this template/predefined exercises/just empty sections. Add this to settings",
@@ -26,6 +26,34 @@
                     "startCharIndex": 0,
                     "endLine": 9,
                     "endCharIndex": 190
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "3106421372",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task Allow added exercise’s editing",
+                "body": [],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/00 - Personal/00 - Daily Notes/16.12.2026.md",
+                "taskLocation": {
+                    "startLine": 10,
+                    "startCharIndex": 0,
+                    "endLine": 10,
+                    "endCharIndex": 42
                 },
                 "completion": "",
                 "cancelledDate": "",
