@@ -1,10 +1,10 @@
 {
     "VaultName": "Main Vault",
-    "Modified_at": "2026-12-21T18:21:40",
+    "Modified_at": "2026-12-21T18:24:41",
     "Pending": {
         "01 - Areas/00 - Personal/00 - Daily Notes/21.12.2026.md": [
             {
-                "id": "2055453195",
+                "id": "2750256660",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task add the guide on how to use the app on first time opening it ⏫",
@@ -32,7 +32,7 @@
                 "reminder": ""
             },
             {
-                "id": "3873453511",
+                "id": "3354380097",
                 "legacyId": "",
                 "status": "/",
                 "title": "- [/] #task add two other themes 🔺",
@@ -60,7 +60,7 @@
                 "reminder": ""
             },
             {
-                "id": "1442155071",
+                "id": "2362925679",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task add animation like Hevy has on app startup (if possible for the webapp) 🔺",
@@ -88,7 +88,7 @@
                 "reminder": ""
             },
             {
-                "id": "1233923213",
+                "id": "2218269287",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task investigate what settings Hevy has, add necessary ones 🔺",
@@ -116,7 +116,7 @@
                 "reminder": ""
             },
             {
-                "id": "522029292",
+                "id": "2216853262",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task translate the app to spanish 🔺",
@@ -200,7 +200,7 @@
                 "reminder": ""
             },
             {
-                "id": "4238393321",
+                "id": "2157298839",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task think on how to monetize the application 🔺",
@@ -228,7 +228,7 @@
                 "reminder": ""
             },
             {
-                "id": "1930425301",
+                "id": "3177677523",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task Можно придумать как интегрировать ии, например дать доступ к тренировкам и тп через mcp чтобы юзер мог использовать свою нейронку для анализа тренировок ⏫",
@@ -250,6 +250,34 @@
                     "startCharIndex": 0,
                     "endLine": 17,
                     "endCharIndex": 166
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "672693605",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task Переименовать history -> analytics ⏫",
+                "body": [],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 2,
+                "dependsOn": [],
+                "filePath": "01 - Areas/00 - Personal/00 - Daily Notes/21.12.2026.md",
+                "taskLocation": {
+                    "startLine": 18,
+                    "startCharIndex": 0,
+                    "endLine": 18,
+                    "endCharIndex": 48
                 },
                 "completion": "",
                 "cancelledDate": "",
