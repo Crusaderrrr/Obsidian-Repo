@@ -124,10 +124,15 @@
         "id": "5e100496dad37991",
         "type": "leaf",
         "state": {
-          "type": "mk-path-view",
-          "state": {},
-          "icon": "layout-grid",
-          "title": "Navigator"
+          "type": "file-explorer",
+          "state": {
+            "sortOrder": "alphabetical",
+            "autoReveal": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-folder-closed",
+          "title": "Files"
         }
       }
     ],
@@ -210,9 +215,7 @@
       "obsidian-kanban:Create new board": false,
       "omnisearch:Omnisearch": false,
       "templater-obsidian:Templater": false,
-      "cmdr:Create or edit task": false,
-      "periodic-notes:Open today": false,
-      "task-board:Open task board": false
+      "cmdr:Create or edit task": false
     }
   },
   "active": "e7a7b303c61786dc",
