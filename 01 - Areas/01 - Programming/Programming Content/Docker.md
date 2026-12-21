@@ -23,3 +23,4 @@ Its **key parts** are:
 ## Content 
 - [[Docker Image build and registry push]]
 - [[Docker Compose]]
+- [[Docker image]]
