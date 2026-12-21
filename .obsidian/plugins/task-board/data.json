@@ -82,8 +82,8 @@
         "showFilteredTags": true,
         "hideEmptyColumns": false,
         "taskCount": {
-          "pending": 2,
-          "completed": 0
+          "pending": 52,
+          "completed": 27
         }
       }
     ],
@@ -344,7 +344,7 @@
       ],
       "hiddenTaskProperties": [],
       "autoAddUniqueID": false,
-      "uniqueIdCounter": 2,
+      "uniqueIdCounter": 4,
       "experimentalFeatures": false,
       "safeGuardFeature": true,
       "lastViewHistory": {

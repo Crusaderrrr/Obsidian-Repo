@@ -1,10 +1,155 @@
 {
     "VaultName": "Obsidian-Repo",
-    "Modified_at": "2026-12-21T14:30:34",
+    "Modified_at": "2026-12-21T14:43:33",
     "Pending": {
+        "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md": [
+            {
+                "id": "3737447182",
+                "legacyId": "",
+                "status": "/",
+                "title": "- [/] #task додумать что сделать с history tab ⛔ 3, 4",
+                "body": [],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [
+                    "3",
+                    "4"
+                ],
+                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
+                "taskLocation": {
+                    "startLine": 2,
+                    "startCharIndex": 0,
+                    "endLine": 2,
+                    "endCharIndex": 54
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "220136959",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task Посмотреть фичи других трекеров и имплементировать необходимые",
+                "body": [],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
+                "taskLocation": {
+                    "startLine": 6,
+                    "startCharIndex": 0,
+                    "endLine": 6,
+                    "endCharIndex": 75
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "4243647097",
+                "legacyId": "",
+                "status": " ",
+                "title": "\t- [ ] #task review the Business start plan",
+                "body": [],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
+                "taskLocation": {
+                    "startLine": 26,
+                    "startCharIndex": 0,
+                    "endLine": 26,
+                    "endCharIndex": 43
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "1657065802",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task чекнуть сайт с гайдом к Claude",
+                "body": [],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
+                "taskLocation": {
+                    "startLine": 31,
+                    "startCharIndex": 0,
+                    "endLine": 31,
+                    "endCharIndex": 43
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "3966068259",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task чекнуть видос из [[Telegram BOT]]",
+                "body": [],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
+                "taskLocation": {
+                    "startLine": 33,
+                    "startCharIndex": 0,
+                    "endLine": 33,
+                    "endCharIndex": 45
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            }
+        ],
         "01 - Areas/00 - Personal/00 - Daily Notes/21.12.2026.md": [
             {
-                "id": "116548280",
+                "id": "3825712926",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task add the guide on how to use the app on first time opening it ⏫",
@@ -32,10 +177,10 @@
                 "reminder": ""
             },
             {
-                "id": "684530488",
+                "id": "821573657",
                 "legacyId": "",
-                "status": " ",
-                "title": "- [ ] #task add two other themes 🔺",
+                "status": "/",
+                "title": "- [/] #task add two other themes 🔺",
                 "body": [],
                 "time": "",
                 "createdDate": "",
@@ -60,7 +205,7 @@
                 "reminder": ""
             },
             {
-                "id": "2941923255",
+                "id": "4198325844",
                 "legacyId": "",
                 "status": " ",
                 "title": "- [ ] #task add animation like Hevy has on app startup (if possible for the webapp) 🔺",
@@ -86,14 +231,12 @@
                 "completion": "",
                 "cancelledDate": "",
                 "reminder": ""
-            }
-        ],
-        "01 - Areas/00 - Personal/00 - Daily Notes/16.12.2026.md": [
+            },
             {
-                "id": "3766340681",
+                "id": "2894318787",
                 "legacyId": "",
-                "status": "/",
-                "title": "- [/] #task Add option to when a workout started from a template to load the exercises from the last workout with this template/predefined exercises/just empty sections. Add this to settings 🔺",
+                "status": " ",
+                "title": "- [ ] #task investigate what settings Hevy has, add necessary ones 🔺",
                 "body": [],
                 "time": "",
                 "createdDate": "",
@@ -106,22 +249,22 @@
                 "frontmatterTags": [],
                 "priority": 1,
                 "dependsOn": [],
-                "filePath": "01 - Areas/00 - Personal/00 - Daily Notes/16.12.2026.md",
+                "filePath": "01 - Areas/00 - Personal/00 - Daily Notes/21.12.2026.md",
                 "taskLocation": {
-                    "startLine": 9,
+                    "startLine": 12,
                     "startCharIndex": 0,
-                    "endLine": 9,
-                    "endCharIndex": 193
+                    "endLine": 12,
+                    "endCharIndex": 69
                 },
                 "completion": "",
                 "cancelledDate": "",
                 "reminder": ""
             },
             {
-                "id": "2621735427",
+                "id": "1619038064",
                 "legacyId": "",
-                "status": "/",
-                "title": "- [/] #task In exercise’s progress tab on graphic to be able to open a workout like in history tab 🔺",
+                "status": " ",
+                "title": "- [ ] #task translate the app to spanish 🔺",
                 "body": [],
                 "time": "",
                 "createdDate": "",
@@ -134,12 +277,154 @@
                 "frontmatterTags": [],
                 "priority": 1,
                 "dependsOn": [],
-                "filePath": "01 - Areas/00 - Personal/00 - Daily Notes/16.12.2026.md",
+                "filePath": "01 - Areas/00 - Personal/00 - Daily Notes/21.12.2026.md",
                 "taskLocation": {
-                    "startLine": 12,
+                    "startLine": 13,
                     "startCharIndex": 0,
-                    "endLine": 12,
-                    "endCharIndex": 101
+                    "endLine": 13,
+                    "endCharIndex": 43
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "3",
+                "legacyId": "3",
+                "status": " ",
+                "title": "- [ ] #task add monthly reports 🆔 3",
+                "body": [],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/00 - Personal/00 - Daily Notes/21.12.2026.md",
+                "taskLocation": {
+                    "startLine": 14,
+                    "startCharIndex": 0,
+                    "endLine": 14,
+                    "endCharIndex": 37
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "4",
+                "legacyId": "4",
+                "status": " ",
+                "title": "- [ ] #task add possibility to check in details the history (from/to specific dates, specific template, tonnage, etc.) 🆔 4",
+                "body": [],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/00 - Personal/00 - Daily Notes/21.12.2026.md",
+                "taskLocation": {
+                    "startLine": 15,
+                    "startCharIndex": 0,
+                    "endLine": 15,
+                    "endCharIndex": 124
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            }
+        ],
+        "01 - Areas/00 - Personal/00 - Daily Notes/14.12.2026.md": [
+            {
+                "id": "4270886787",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task stdio - find out what the fuck is that 🔺",
+                "body": [],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 1,
+                "dependsOn": [],
+                "filePath": "01 - Areas/00 - Personal/00 - Daily Notes/14.12.2026.md",
+                "taskLocation": {
+                    "startLine": 9,
+                    "startCharIndex": 0,
+                    "endLine": 9,
+                    "endCharIndex": 54
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "1103672734",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task Grips to fix somehow 🔺",
+                "body": [],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 1,
+                "dependsOn": [],
+                "filePath": "01 - Areas/00 - Personal/00 - Daily Notes/14.12.2026.md",
+                "taskLocation": {
+                    "startLine": 10,
+                    "startCharIndex": 0,
+                    "endLine": 10,
+                    "endCharIndex": 36
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "3075075120",
+                "legacyId": "",
+                "status": "/",
+                "title": "- [/] #task Biceps curl (machine) add mapping for Hevy export",
+                "body": [],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/00 - Personal/00 - Daily Notes/14.12.2026.md",
+                "taskLocation": {
+                    "startLine": 11,
+                    "startCharIndex": 0,
+                    "endLine": 11,
+                    "endCharIndex": 61
                 },
                 "completion": "",
                 "cancelledDate": "",
@@ -1346,264 +1631,6 @@
                 "reminder": ""
             }
         ],
-        "01 - Areas/00 - Personal/00 - Daily Notes/14.12.2026.md": [
-            {
-                "id": "3068787059",
-                "legacyId": "",
-                "status": " ",
-                "title": "- [ ] #task stdio - find out what the fuck is that 🔺",
-                "body": [],
-                "time": "",
-                "createdDate": "",
-                "startDate": "",
-                "scheduledDate": "",
-                "due": "",
-                "tags": [
-                    "#task"
-                ],
-                "frontmatterTags": [],
-                "priority": 1,
-                "dependsOn": [],
-                "filePath": "01 - Areas/00 - Personal/00 - Daily Notes/14.12.2026.md",
-                "taskLocation": {
-                    "startLine": 9,
-                    "startCharIndex": 0,
-                    "endLine": 9,
-                    "endCharIndex": 54
-                },
-                "completion": "",
-                "cancelledDate": "",
-                "reminder": ""
-            },
-            {
-                "id": "1740742842",
-                "legacyId": "",
-                "status": " ",
-                "title": "- [ ] #task Grips to fix somehow 🔺",
-                "body": [],
-                "time": "",
-                "createdDate": "",
-                "startDate": "",
-                "scheduledDate": "",
-                "due": "",
-                "tags": [
-                    "#task"
-                ],
-                "frontmatterTags": [],
-                "priority": 1,
-                "dependsOn": [],
-                "filePath": "01 - Areas/00 - Personal/00 - Daily Notes/14.12.2026.md",
-                "taskLocation": {
-                    "startLine": 10,
-                    "startCharIndex": 0,
-                    "endLine": 10,
-                    "endCharIndex": 36
-                },
-                "completion": "",
-                "cancelledDate": "",
-                "reminder": ""
-            },
-            {
-                "id": "329353946",
-                "legacyId": "",
-                "status": " ",
-                "title": "- [ ] #task Biceps curl (machine) add mapping for Hevy export",
-                "body": [],
-                "time": "",
-                "createdDate": "",
-                "startDate": "",
-                "scheduledDate": "",
-                "due": "",
-                "tags": [
-                    "#task"
-                ],
-                "frontmatterTags": [],
-                "priority": 0,
-                "dependsOn": [],
-                "filePath": "01 - Areas/00 - Personal/00 - Daily Notes/14.12.2026.md",
-                "taskLocation": {
-                    "startLine": 11,
-                    "startCharIndex": 0,
-                    "endLine": 11,
-                    "endCharIndex": 62
-                },
-                "completion": "",
-                "cancelledDate": "",
-                "reminder": ""
-            }
-        ],
-        "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md": [
-            {
-                "id": "260818527",
-                "legacyId": "",
-                "status": " ",
-                "title": "- [ ] #task додумать что сделать с history tab",
-                "body": [],
-                "time": "",
-                "createdDate": "",
-                "startDate": "",
-                "scheduledDate": "",
-                "due": "",
-                "tags": [
-                    "#task"
-                ],
-                "frontmatterTags": [],
-                "priority": 0,
-                "dependsOn": [],
-                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
-                "taskLocation": {
-                    "startLine": 2,
-                    "startCharIndex": 0,
-                    "endLine": 2,
-                    "endCharIndex": 46
-                },
-                "completion": "",
-                "cancelledDate": "",
-                "reminder": ""
-            },
-            {
-                "id": "3753344260",
-                "legacyId": "",
-                "status": " ",
-                "title": "- [ ] #task Посмотреть фичи других трекеров и имплементировать необходимые",
-                "body": [],
-                "time": "",
-                "createdDate": "",
-                "startDate": "",
-                "scheduledDate": "",
-                "due": "",
-                "tags": [
-                    "#task"
-                ],
-                "frontmatterTags": [],
-                "priority": 0,
-                "dependsOn": [],
-                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
-                "taskLocation": {
-                    "startLine": 6,
-                    "startCharIndex": 0,
-                    "endLine": 6,
-                    "endCharIndex": 75
-                },
-                "completion": "",
-                "cancelledDate": "",
-                "reminder": ""
-            },
-            {
-                "id": "3366264412",
-                "legacyId": "",
-                "status": " ",
-                "title": "\t- [ ] #task review the Business start plan",
-                "body": [],
-                "time": "",
-                "createdDate": "",
-                "startDate": "",
-                "scheduledDate": "",
-                "due": "",
-                "tags": [
-                    "#task"
-                ],
-                "frontmatterTags": [],
-                "priority": 0,
-                "dependsOn": [],
-                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
-                "taskLocation": {
-                    "startLine": 26,
-                    "startCharIndex": 0,
-                    "endLine": 26,
-                    "endCharIndex": 43
-                },
-                "completion": "",
-                "cancelledDate": "",
-                "reminder": ""
-            },
-            {
-                "id": "2352013397",
-                "legacyId": "",
-                "status": " ",
-                "title": "- [ ] #task чекнуть сайт с гайдом к Claude",
-                "body": [],
-                "time": "",
-                "createdDate": "",
-                "startDate": "",
-                "scheduledDate": "",
-                "due": "",
-                "tags": [
-                    "#task"
-                ],
-                "frontmatterTags": [],
-                "priority": 0,
-                "dependsOn": [],
-                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
-                "taskLocation": {
-                    "startLine": 31,
-                    "startCharIndex": 0,
-                    "endLine": 31,
-                    "endCharIndex": 43
-                },
-                "completion": "",
-                "cancelledDate": "",
-                "reminder": ""
-            },
-            {
-                "id": "1101167383",
-                "legacyId": "",
-                "status": " ",
-                "title": "- [ ] #task чекнуть видос из [[Telegram BOT]]",
-                "body": [],
-                "time": "",
-                "createdDate": "",
-                "startDate": "",
-                "scheduledDate": "",
-                "due": "",
-                "tags": [
-                    "#task"
-                ],
-                "frontmatterTags": [],
-                "priority": 0,
-                "dependsOn": [],
-                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md",
-                "taskLocation": {
-                    "startLine": 33,
-                    "startCharIndex": 0,
-                    "endLine": 33,
-                    "endCharIndex": 45
-                },
-                "completion": "",
-                "cancelledDate": "",
-                "reminder": ""
-            }
-        ],
-        "01 - Areas/00 - Personal/01 - Weekly Notes/W50-2026.md": [
-            {
-                "id": "2",
-                "legacyId": "2",
-                "status": " ",
-                "title": "- [ ] #task add NIF and address 🆔 2",
-                "body": [],
-                "time": "",
-                "createdDate": "",
-                "startDate": "",
-                "scheduledDate": "",
-                "due": "",
-                "tags": [
-                    "#task"
-                ],
-                "frontmatterTags": [],
-                "priority": 0,
-                "dependsOn": [],
-                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W50-2026.md",
-                "taskLocation": {
-                    "startLine": 2,
-                    "startCharIndex": 0,
-                    "endLine": 2,
-                    "endCharIndex": 37
-                },
-                "completion": "",
-                "cancelledDate": "",
-                "reminder": ""
-            }
-        ],
         "05 - Templates/Telegram Sync.md": [],
         "05 - Templates/Weekly Note Template.md": [],
         "05 - Templates/MoC Template.md": [],
@@ -2524,7 +2551,7 @@
         "01 - Areas/00 - Personal/01 - Weekly Notes/W48-2026.md": [],
         "01 - Areas/00 - Personal/01 - Weekly Notes/W49-2026.md": [
             {
-                "id": "373251287",
+                "id": "2027426194",
                 "legacyId": "",
                 "status": "x",
                 "title": "- [x] #task Сделать программы тренировок которые будут иметь темплейты тренировок и можно программу по умолчанию выбрать",
@@ -2552,7 +2579,7 @@
                 "reminder": ""
             },
             {
-                "id": "1694408751",
+                "id": "3205768444",
                 "legacyId": "",
                 "status": "x",
                 "title": "- [x] #task Когда добавляется упражнение с разными хватами в кг и реп записывается значение предыдущего раза, но оно останется неизменным если менять хват, но колонка предыдущего меняется, подумать норм ли так",
@@ -2580,7 +2607,7 @@
                 "reminder": ""
             },
             {
-                "id": "3436247225",
+                "id": "705377819",
                 "legacyId": "",
                 "status": "x",
                 "title": "- [x] #task Дропдаун на … в упражнении и плашку таймера и сеты в самих упражнения (более прозрачные которые не готовы и тусклее) сделать стеклянным в гласс теме ✅ 2026-11-30",
@@ -2608,7 +2635,7 @@
                 "reminder": ""
             },
             {
-                "id": "178746012",
+                "id": "3431222009",
                 "legacyId": "",
                 "status": "x",
                 "title": "- [x] #task если запустил тренировку без темплейта то по её окончанию можно будет применить темплейт на эту тренировку и упражнения которые соответствуют секциям будут в них помещены в порядке секций, если есть упражнение для которого нет секции оно будет добавлено в конец",
@@ -2636,7 +2663,7 @@
                 "reminder": ""
             },
             {
-                "id": "2640322778",
+                "id": "3499269218",
                 "legacyId": "",
                 "status": "x",
                 "title": "- [x] #task Чекнуть можно ли как-то сделать плавнее загрузку инфы упражнения которое не в кэше",
@@ -2664,7 +2691,7 @@
                 "reminder": ""
             },
             {
-                "id": "481083366",
+                "id": "2941019198",
                 "legacyId": "",
                 "status": "-",
                 "title": "- [-] #task добавить скелетоны для всех станиц при загрузке, так красивее",
@@ -2692,7 +2719,7 @@
                 "reminder": ""
             },
             {
-                "id": "4254930589",
+                "id": "1715730032",
                 "legacyId": "",
                 "status": "x",
                 "title": "- [x] #task В календаре отображать темплейт который был использован для тренировки (либо какой-то отдельный индикатор либо что-то другое)",
@@ -2720,7 +2747,7 @@
                 "reminder": ""
             },
             {
-                "id": "2058481198",
+                "id": "1867392594",
                 "legacyId": "",
                 "status": "x",
                 "title": "- [x] #task Add the possibility to close some menus by swiping down from the top side of the menu ⏫",
@@ -2748,7 +2775,7 @@
                 "reminder": ""
             },
             {
-                "id": "2015587205",
+                "id": "91501620",
                 "legacyId": "",
                 "status": "x",
                 "title": "- [x] #task Remove scroll bars ⏫",
@@ -2776,7 +2803,7 @@
                 "reminder": ""
             },
             {
-                "id": "1269150780",
+                "id": "4182984206",
                 "legacyId": "",
                 "status": "x",
                 "title": "- [x] #task Migrate some components to glisse from [[Telegram Bot]] 🔺",
@@ -2804,7 +2831,7 @@
                 "reminder": ""
             },
             {
-                "id": "3751777724",
+                "id": "2616230673",
                 "legacyId": "",
                 "status": "x",
                 "title": "- [x] #task resolve bugs with the app: when many exercises buttons below become smaller; complete them button in the end of the workout - fix color; the animation on app startup is buggy 🔺",
@@ -2832,7 +2859,7 @@
                 "reminder": ""
             },
             {
-                "id": "1640076004",
+                "id": "3809127952",
                 "legacyId": "",
                 "status": "x",
                 "title": "- [x] #task Add animation on exercise add in workout",
@@ -2860,7 +2887,7 @@
                 "reminder": ""
             },
             {
-                "id": "1471397315",
+                "id": "734455128",
                 "legacyId": "",
                 "status": "x",
                 "title": "- [x] #task #landing Склепать лендинговый сайт 🔺 ⛔ 2",
@@ -2894,7 +2921,7 @@
                 "reminder": ""
             },
             {
-                "id": "3374444703",
+                "id": "1447933642",
                 "legacyId": "",
                 "status": "x",
                 "title": "\t- [x] #task check the site plan that I will show to claude (remove design part from there since I will be designing, possibly some other parts too)",
@@ -2922,7 +2949,7 @@
                 "reminder": ""
             },
             {
-                "id": "4036265490",
+                "id": "725566092",
                 "legacyId": "",
                 "status": "x",
                 "title": "\t- [x] #task check the site plan that I will show to claude (remove design part from there since I will be designing, possibly some other parts too) ✅ 2026-12-04",
@@ -2950,7 +2977,7 @@
                 "reminder": ""
             },
             {
-                "id": "3176328465",
+                "id": "1306538867",
                 "legacyId": "",
                 "status": "x",
                 "title": "\t- [x] #task Найти сервис где буду хостить ⏫",
@@ -2978,7 +3005,7 @@
                 "reminder": ""
             },
             {
-                "id": "489678738",
+                "id": "3967550716",
                 "legacyId": "",
                 "status": "x",
                 "title": "\t- [x] #task Придумать имя и найти домен ⏫",
@@ -3006,7 +3033,7 @@
                 "reminder": ""
             },
             {
-                "id": "2356160791",
+                "id": "985139655",
                 "legacyId": "",
                 "status": "x",
                 "title": "- [x] #task посмотреть как можно удобнее организовать todo в обсидиан",
@@ -3215,7 +3242,7 @@
         ],
         "01 - Areas/00 - Personal/00 - Daily Notes/14.12.2026.md": [
             {
-                "id": "14448637",
+                "id": "3386004899",
                 "legacyId": "",
                 "status": "x",
                 "title": "- [x] #task Сделать план по бизнесу для Ханны 🔺",
@@ -3246,7 +3273,35 @@
         "01 - Areas/01 - Programming/Programming Content/Docker image.md": [],
         "01 - Areas/00 - Personal/00 - Daily Notes/16.12.2026.md": [
             {
-                "id": "1296962380",
+                "id": "2363852310",
+                "legacyId": "",
+                "status": "x",
+                "title": "- [x] #task Add option to when a workout started from a template to load the exercises from the last workout with this template/predefined exercises/just empty sections. Add this to settings 🔺",
+                "body": [],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 1,
+                "dependsOn": [],
+                "filePath": "01 - Areas/00 - Personal/00 - Daily Notes/16.12.2026.md",
+                "taskLocation": {
+                    "startLine": 9,
+                    "startCharIndex": 0,
+                    "endLine": 9,
+                    "endCharIndex": 193
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            },
+            {
+                "id": "2763631758",
                 "legacyId": "",
                 "status": "x",
                 "title": "- [x] #task Allow added exercise’s editing 🔺",
@@ -3274,7 +3329,7 @@
                 "reminder": ""
             },
             {
-                "id": "2051724111",
+                "id": "2176605902",
                 "legacyId": "",
                 "status": "x",
                 "title": "- [x] #task Notes left on exercises are not shown on next workout 🔺",
@@ -3300,10 +3355,67 @@
                 "completion": "",
                 "cancelledDate": "",
                 "reminder": ""
+            },
+            {
+                "id": "1781947205",
+                "legacyId": "",
+                "status": "x",
+                "title": "- [x] #task In exercise’s progress tab on graphic to be able to open a workout like in history tab 🔺",
+                "body": [],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 1,
+                "dependsOn": [],
+                "filePath": "01 - Areas/00 - Personal/00 - Daily Notes/16.12.2026.md",
+                "taskLocation": {
+                    "startLine": 12,
+                    "startCharIndex": 0,
+                    "endLine": 12,
+                    "endCharIndex": 101
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
             }
         ],
         "00 - Map of Content/00 - Programming MoC.md": [],
         "01 - Areas/01 - Programming/Programming Content/Content Delivery Network.md": [],
-        "01 - Areas/00 - Personal/00 - Daily Notes/21.12.2026.md": []
+        "01 - Areas/00 - Personal/01 - Weekly Notes/W50-2026.md": [
+            {
+                "id": "2",
+                "legacyId": "2",
+                "status": "x",
+                "title": "- [x] #task add NIF and address 🆔 2",
+                "body": [],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 0,
+                "dependsOn": [],
+                "filePath": "01 - Areas/00 - Personal/01 - Weekly Notes/W50-2026.md",
+                "taskLocation": {
+                    "startLine": 2,
+                    "startCharIndex": 0,
+                    "endLine": 2,
+                    "endCharIndex": 36
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            }
+        ]
     }
 }
