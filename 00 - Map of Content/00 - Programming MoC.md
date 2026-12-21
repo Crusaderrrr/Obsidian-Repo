@@ -39,6 +39,7 @@ banner: 04 - Attachments/florian-olivo-4hbJ-eymZ1o-unsplash.jpg
 - [[Basics for Architecture]]
 - [[Scaling]]
 - [[Load Balancing]]
+- [[Content Delivery Network]]
 
 # AI
 - [[Mastering Claude Code]]
