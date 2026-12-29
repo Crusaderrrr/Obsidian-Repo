@@ -11,10 +11,17 @@
             "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
-              "type": "home-tab-view",
-              "state": {},
-              "icon": "search",
-              "title": "Home tab"
+              "type": "markdown",
+              "state": {
+                "file": "01 - Areas/00 - Personal/Main.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Main"
             }
           }
         ]
@@ -101,7 +108,7 @@
         }
       },
       {
-        "id": "5e100496dad37991",
+        "id": "606f9abf741b4b8a",
         "type": "leaf",
         "state": {
           "type": "file-explorer",
@@ -116,7 +123,7 @@
         }
       },
       {
-        "id": "606f9abf741b4b8a",
+        "id": "00b7ef94990e553e",
         "type": "leaf",
         "state": {
           "type": "mk-path-view",
@@ -205,13 +212,15 @@
       "obsidian-kanban:Create new board": false,
       "omnisearch:Omnisearch": false,
       "templater-obsidian:Templater": false,
-      "cmdr:Create or edit task": false
+      "cmdr:Create or edit task": false,
+      "periodic-notes:Open today": false,
+      "task-board:Open task board": false
     }
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "01 - Areas/00 - Personal/00 - Daily Notes/21.12.2026.md",
     "01 - Areas/00 - Personal/Main.md",
+    "01 - Areas/00 - Personal/00 - Daily Notes/21.12.2026.md",
     "01 - Areas/00 - Personal/00 - Daily Notes/16.12.2026.md",
     "01 - Areas/00 - Personal/00 - Daily Notes/14.12.2026.md",
     "04 - Attachments/Pasted image 20261214162730.png",
