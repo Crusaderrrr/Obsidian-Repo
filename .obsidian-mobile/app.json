@@ -3,5 +3,6 @@
   "attachmentFolderPath": "04 - Attachments",
   "promptDelete": false,
   "rightToLeft": false,
-  "showInlineTitle": true
+  "showInlineTitle": true,
+  "mobileNativeInterface": false
 }

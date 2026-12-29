@@ -1,7 +1,37 @@
 {
     "VaultName": "Main Vault",
-    "Modified_at": "2026-12-21T18:24:41",
+    "Modified_at": "2026-12-29T17:00:20",
     "Pending": {
+        "01 - Areas/00 - Personal/00 - Daily Notes/29.12.2026.md": [
+            {
+                "id": "91194882",
+                "legacyId": "",
+                "status": " ",
+                "title": "- [ ] #task Count warmup sets option, check if exists in the app or not 🔺",
+                "body": [],
+                "time": "",
+                "createdDate": "",
+                "startDate": "",
+                "scheduledDate": "",
+                "due": "",
+                "tags": [
+                    "#task"
+                ],
+                "frontmatterTags": [],
+                "priority": 1,
+                "dependsOn": [],
+                "filePath": "01 - Areas/00 - Personal/00 - Daily Notes/29.12.2026.md",
+                "taskLocation": {
+                    "startLine": 9,
+                    "startCharIndex": 0,
+                    "endLine": 9,
+                    "endCharIndex": 74
+                },
+                "completion": "",
+                "cancelledDate": "",
+                "reminder": ""
+            }
+        ],
         "01 - Areas/00 - Personal/00 - Daily Notes/21.12.2026.md": [
             {
                 "id": "2750256660",
@@ -18283,6 +18313,7 @@
         ],
         "01 - Areas/01 - Programming/Programming Content/Content Delivery Network.md": [],
         "01 - Areas/01 - Programming/Programming Content/Docker image.md": [],
-        "01 - Areas/00 - Personal/00 - Daily Notes/21.12.2026.md": []
+        "01 - Areas/00 - Personal/00 - Daily Notes/21.12.2026.md": [],
+        "01 - Areas/00 - Personal/00 - Daily Notes/29.12.2026.md": []
     }
 }
