@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01 - Areas/00 - Personal/Main.md",
+                "file": "01 - Areas/00 - Personal/00 - Daily Notes/29.12.2026.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Main"
+              "title": "29.12.2026"
             }
           }
         ]
@@ -219,6 +219,8 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "00 - Map of Content/00 - Programming MoC.md",
+    "01 - Areas/00 - Personal/00 - Daily Notes/29.12.2026.md",
     "01 - Areas/00 - Personal/Main.md",
     "01 - Areas/00 - Personal/00 - Daily Notes/21.12.2026.md",
     "01 - Areas/00 - Personal/00 - Daily Notes/16.12.2026.md",
@@ -227,7 +229,6 @@
     "01 - Areas/01 - Programming/AI/MCP.md",
     "01 - Areas/01 - Programming/Internet/Web/Browser Architecture.md",
     "01 - Areas/01 - Programming/Internet/What happens on entering URL.md",
-    "00 - Map of Content/00 - Programming MoC.md",
     "01 - Areas/01 - Programming/AI/Tool calling.md",
     "01 - Areas/01 - Programming/Programming Content/План роста разработчика H1 2027.md",
     "01 - Areas/01 - Programming/Languages/Java/Java Content/Spring Transactions.md",
@@ -247,7 +248,6 @@
     "Image.md",
     "04 - Attachments/IMG_3929.jpeg",
     "01 - Areas/00 - Personal/01 Self-improvement MoC.md",
-    "01 - Areas/01 - Programming/Git/GitHub Repos.md",
     "04 - Attachments/florian-olivo-4hbJ-eymZ1o-unsplash.jpg",
     "04 - Attachments/Pasted image 20261104125218.png",
     "04 - Attachments/Pasted image 20261104140256.png",
